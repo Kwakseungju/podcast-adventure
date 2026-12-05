@@ -220,6 +220,46 @@
     "market_relevance": "The discussion highlights that investors should monitor how Fed rate decisions may be swayed by market volatility and recognize the growing role of AI in corporate capital allocation."
   },
   {
+    "id": "3c54eadf839967ae29c2ddf2758bf5ec",
+    "source_id": "masters_in_business",
+    "source_name": "Masters in Business",
+    "source_org": "Bloomberg",
+    "source_color": "#eab308",
+    "title": "Meme Stocks & Commission Free Earnings: Masters in Business with Vlad Tenev",
+    "description": "<p>Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, and the company's push into banking and financial services.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-04",
+    "week": "2026-W49",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/0dd3496f-16b2-424a-a301-b51601381066/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0dd3496f-16b2-424a-a301-b51601381066/transcript?format=TextWithTimestamps&t=1796411137",
+    "episode_url": "https://omny.fm/shows/masters-in-business/meme-stocks-commission-free-earnings-masters-in-business-with-vlad-tenev",
+    "type": "podcast",
+    "duration_secs": 3609,
+    "transcript_length": 51640,
+    "speaker": "Vlad Tenev — CEO, Robinhood",
+    "one_line_summary": "Robinhood’s founding was driven by the convergence of electronic trading, mobile technology, and a post‑crisis desire to democratize investing.",
+    "summary": "Vlad Tenev explains that Robinhood was born from three converging forces: the shift to electronic, algorithmic trading after the 2008 financial crisis; the rise of mobile app technology with the iPhone; and the social unrest of Occupy Wall Street, which highlighted wealth inequality. He recounts his academic background in mathematics and physics, his early startup attempts (Celeris, Kronos Research), and how the failure of those ventures led him to pursue a consumer product that could have a broad societal impact. Tenev emphasizes the importance of early investing, citing the “Trump Accounts” program that automatically opens brokerage accounts for newborns, giving investors an extra 18 years of compounding. He also discusses the philanthropic angle of the program, allowing donors to target specific states or schools, and highlights early high‑profile donors such as Michael and Susan Dell.\n\nKey data points include: nearly 30 million Robinhood customers; Kronos Research generated a few million in revenue; the iPhone’s release coincided with the global financial crisis; and the Rule of 72 shows a 10.2% annual return doubles an investment in seven years.",
+    "key_themes": [
+      "Democratization of investing",
+      "Early compounding and financial inclusion",
+      "Philanthropic innovation"
+    ],
+    "market_signals": [
+      "Robinhood has nearly 30 million customers in the U.S.",
+      "Kronos Research generated a few million in revenue, bootstrapped and profitable.",
+      "The iPhone’s release coincided with the global financial crisis.",
+      "Rule of 72: 10.2% annual returns means money doubles every seven years.",
+      "Trump Accounts program automatically opens brokerage accounts for newborns, adding 18 years of compounding."
+    ],
+    "framework_insights": [
+      "Convergence of technology, social movement, and market structure can create disruptive platforms.",
+      "Early adoption and compounding can dramatically alter long‑term wealth outcomes.",
+      "Philanthropy can be scaled by leveraging existing financial infrastructure and direct targeting.",
+      "Entrepreneurial impact can be measured by societal reach rather than revenue alone.",
+      "Democratizing access to capital markets can address wealth inequality over time."
+    ],
+    "market_relevance": "The discussion highlights how fintech platforms can accelerate early investing and wealth accumulation, offering investors a new lens on the long‑term benefits of market participation and the potential for fintech‑enabled philanthropy to reshape capital allocation."
+  },
+  {
     "id": "6d7cfe24cec1f8cfee98e326d5fb5251",
     "source_id": "credit_edge",
     "source_name": "The Credit Edge",
