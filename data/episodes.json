@@ -1,5 +1,84 @@
 [
   {
+    "id": "5ede6ae5270a212a4e654b103c681883",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+    "description": "<p>There is a lot of handwringing over the future of cryptography and cybersecurity. For months now, AI companies have been finding bugs and vulnerabilities that threaten lots of systems we use to protect sensitive data. Then, last week, the NSA released a report that said AI labs had warned them that &ldquo;recent discoveries&rdquo; could &ldquo;impact the security of some cryptographic systems&rdquo; that government agencies use. The report &mdash; and its recommendation to prepare for so-called post-quantum cryptography &mdash; sent lots of people scrambling to secure their cybersecurity protocols. It also led to a rare joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle that endorsed the NSA's report. So what actually is post-quantum cryptography? And what are AI models capable of right now that has cybersecurity experts so worried? To understand what's going on, on this episode we speak with the computer scientist Gorjan Alagic, and he explains the mechanics of cryptography that made the Internet possible, why advances in quantum computing and AI models pose such a great threat to cybersecurity we often take for granted, and if cryptocurrency will remain secure.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/newsletters/2026-12-06/cybersecurity-is-the-biggest-theme-of-2026-thanks-to-ai?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">A Late-Breaking Candidate for the Biggest Theme of 2026</a><br /><a href=\"https://www.bloomberg.com/news/videos/2026-12-03/bank-of-america-ceo-says-cybersecurity-is-top-priority-video?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Bank of America CEO Says Cybersecurity Is Top Priority</a></p> <p>Only <a href=\"http://Bloomberg.com\">Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-07",
+    "week": "2026-W50",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/286e821c-2407-41ff-888c-b51900416d42/transcript?format=TextWithTimestamps&t=1796634181",
+    "episode_url": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+    "type": "podcast",
+    "duration_secs": 2978,
+    "transcript_length": 48518,
+    "speaker": "Gorian Alagic — associate research scientist, University of Maryland",
+    "one_line_summary": "Quantum computing threatens RSA‑based encryption, sparking a crypto sell‑off and a slow, costly shift to post‑quantum standards.",
+    "summary": "Bitcoin was trading around $50,000 on the day of recording, and the episode links its recent sell‑off to heightened concern over quantum‑resistant cryptography.  The U.S. National Security Agency issued a statement urging operators to accelerate adoption of quantum‑safe cryptography, and Anthropic’s AI model identified theoretical weaknesses in the mathematics underpinning many encryption protocols.  Gorian Alagic explains that classical computers use deterministic logic, while quantum computers exploit quantum mechanics to solve specific problems—most notably factoring large integers—much faster via Shor’s algorithm.  RSA, which relies on the difficulty of factoring a product of two large primes, is therefore the most vulnerable asymmetric scheme.  Despite the threat, no quantum computer today can break cryptography; the transition to post‑quantum systems is expensive and slow, with only 7 % of enterprises having deployed quantum‑safe cryptography at a meaningful scale.\n\nThe discussion also clarifies the difference between symmetric and asymmetric encryption, the role of digital signatures for authenticity, and the broader need for new mathematical primitives that remain hard for quantum machines.",
+    "key_themes": [
+      "Quantum‑resistant cryptography",
+      "RSA factoring vulnerability",
+      "Crypto market volatility"
+    ],
+    "market_signals": [
+      "Bitcoin trading around $50,000",
+      "NSA urges operators to adopt quantum‑safe cryptography",
+      "Anthropic identified theoretical weaknesses in encryption math",
+      "Only 7% of enterprises deployed quantum‑safe cryptography",
+      "No current quantum computers can threaten cryptography yet"
+    ],
+    "framework_insights": [
+      "Symmetric encryption uses a shared secret key; asymmetric encryption uses a public key for encryption and a private key for decryption",
+      "RSA’s security depends on the hardness of factoring a large integer into two primes",
+      "Quantum computers solve specific problems fast via Shor’s algorithm, not because of raw speed but due to quantum mechanics",
+      "Transition to post‑quantum cryptography is long, expensive, and requires new mathematical primitives",
+      "Cryptography serves both secrecy (encryption) and authenticity (digital signatures)"
+    ],
+    "market_relevance": "Investors should watch crypto volatility and the pace of post‑quantum standard adoption, as delayed transitions could expose critical infrastructure to future quantum attacks."
+  },
+  {
+    "id": "c6e4e67024fb35eb681e05f28063b130",
+    "source_id": "capital_allocators",
+    "source_name": "Capital Allocators",
+    "source_org": "Ted Seides",
+    "source_color": "#f43f5e",
+    "title": "Darpan Kapadia: AI Power Demand and the 5-Year Supply Gap | LS Power",
+    "description": "Darpan Kapadia is COO of LS Power, a leading development, investment, and operating company focused on North American power generation, electric transmission, and energy infrastructure. LS has raised $20 billion in private equity assets, currently operates 14GW of power generation across 132 gas-fired and renewable projects, and has built 780 miles of high-voltage transmission lines with another 400 miles in construction or development.\n\nOur conversation covers the surge in electricity demand, the challenges of expanding power supply, and the investment opportunities created by complexity and industry transitions.\n\nChapters:\n0:00 From Mumbai to Goldman Sachs\n2:25 Joining LS Power with no assets\n3:07 Selling before the 2001 power crash\n6:05 Today's platform: PE, transmission, generation\n10:12 Risk, return and duration\n12:15 How the US power industry is structured\n15:18 What makes a deal attractive\n16:35 Why transitions create opportunity\n19:52 Adding value plant by plant: the NRG sale\n24:21 Transmission as an information edge\n25:28 Renewables after the tax-credit rollback\n29:47 AI and the surge in power demand\n32:00 Underwriting demand vs. supply\n35:18 Relieving the supply bottleneck\n36:48 Nuclear and alternative fuels\n40:09 Development as venture capital\n42:16 Pedal to the metal across the platform\n44:03 What gets LS Power interested\n45:23 Diligence at scale: Algonquin\n47:05 Algonquin and Constellation\n49:33 Hedging strategy\n52:01 Portfolio construction\n53:57 Navigating politics and policy\n56:19 Raising Fund VI\n58:03 LP pushback\n59:25 First job at a deli\n1:01:41 Giving back to higher education\n1:05:39 Life lesson: get off the treadmill\n\n\nSubscribe to the mailing list: https://capitalallocators.com/\nAccess Transcript with Premium Membership: https://capitalallocators.com/signup/\nSubscribe on Apple Podcast: https://podcasts.apple.com/us/podcast/capital-allocators-inside-the-institutional/id1223764016\nFollow Ted on Twitter: https://twitter.com/tseides\nFollow Ted on LinkedIn: https://www.linkedin.com/in/tedseides/\n\nEditing and post-production work for this episode was provided by The Podcast Consultant (https://thepodcastconsultant.com)\n\n\n#CapitalAllocators #LSPower #PowerInfrastructure #EnergyInvesting #DataCenters #PrivateEquity #InstitutionalInvesting",
+    "published": "2026-12-07",
+    "week": "2026-W50",
+    "video_id": "8mBwd_a0s4E",
+    "episode_url": "https://www.youtube.com/watch?v=8mBwd_a0s4E",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 2290,
+    "speaker": "Darpan Kapadia — COO, LS Power",
+    "one_line_summary": "LS Power’s $20 billion PE platform is positioned to capture the 5‑year supply gap in U.S. power as AI‑driven demand surges, with a focus on gas‑fired, renewable, and transmission assets.",
+    "summary": "Darpan Kapadia, COO of LS Power, outlines the firm’s $20 billion private equity platform that currently operates 14 GW of generation across 132 gas‑fired and renewable projects and has built 780 miles of high‑voltage transmission lines, with an additional 400 miles in construction or development. He discusses the growing electricity demand driven by AI and data centers, the challenges of expanding supply, and how LS Power’s integrated PE, transmission, and generation model creates investment opportunities. Kapadia highlights the importance of adding value plant‑by‑plant, leveraging information edges in transmission, and navigating policy and political risks while raising Fund VI amid LP pushback.\n\nKey themes include the structural mismatch between demand and supply, the role of AI in accelerating power needs, and the strategic advantage of LS Power’s diversified platform in capturing value across the power value chain.",
+    "key_themes": [
+      "Demand‑Supply Gap",
+      "AI‑Driven Power Demand",
+      "Integrated Power Platform"
+    ],
+    "market_signals": [
+      "LS has raised $20 billion in private equity assets",
+      "LS currently operates 14GW of power generation across 132 gas‑fired and renewable projects",
+      "LS has built 780 miles of high‑voltage transmission lines with another 400 miles in construction or development",
+      "AI and the surge in power demand",
+      "Underwriting demand vs. supply"
+    ],
+    "framework_insights": [
+      "LS Power’s platform integrates PE, transmission, and generation to capture value across the power value chain",
+      "Adding value plant‑by‑plant is a key strategy for creating upside",
+      "Transmission is viewed as an information edge that can enhance investment decisions",
+      "Navigating politics and policy is essential for successful power infrastructure investment",
+      "Raising a new fund requires addressing LP pushback and aligning incentives"
+    ],
+    "market_relevance": "The convergence of AI‑driven electricity demand and a 5‑year supply gap presents a timely opportunity for investors to deploy capital into diversified power assets, while LS Power’s integrated approach offers a structured path to capture upside in a tightening market."
+  },
+  {
     "id": "3c40775a3f36099e1694fde4ad47fc06",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
