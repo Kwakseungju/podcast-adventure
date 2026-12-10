@@ -1,5 +1,179 @@
 [
   {
+    "id": "f390c13466e1de1ee83ee437825fbd00",
+    "source_id": "credit_edge",
+    "source_name": "The Credit Edge",
+    "source_org": "Bloomberg Intelligence",
+    "source_color": "#f97316",
+    "title": "Private Debt Is The Weakest Link in US Credit Markets, Says BofA",
+    "description": "<p>Private markets will see the highest level of missed debt payments next year, according to Bank of America. &ldquo;We&rsquo;re still calling for PC to be the weakest link across credit,&rdquo; Neha Khoda, the bank&rsquo;s head of US credit strategy, tells Bloomberg News&rsquo; James Crombie and Bloomberg Intelligence&rsquo;s Steve Flynn in the latest Credit Edge podcast, referring to private credit. BofA expects a 7% default rate in private credit for 2027, compared with 4% in leveraged loans and 2.5% in high-yield bonds. &ldquo;There are some green shoots there,&rdquo; she adds, pointing to a jump in private debt fundraising and higher issuance. They also discuss AI debt issuance forecasts, why investor demand for credit has fallen recently and contagion risks.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-10",
+    "week": "2026-W50",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/645e3e96-1e2e-45ff-b457-b51c0157aede/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/645e3e96-1e2e-45ff-b457-b51c0157aede/transcript?format=TextWithTimestamps&t=1796936088",
+    "episode_url": "https://omny.fm/shows/the-credit-edge-by-bloomberg-intelligence/private-debt-is-the-weakest-link-in-us-credit-markets-says-bofa",
+    "type": "podcast",
+    "duration_secs": 3223,
+    "transcript_length": 43116,
+    "speaker": "Neha Khoda — Head of U.S. Credit Strategy, Bank of America",
+    "one_line_summary": "Private credit remains the weakest link in U.S. credit markets, with a projected 7% default rate in 2027 driven by a steep maturity wall and high rates, while AI tailwinds boost hardware and utilities but disintermediation pressures hit software and BDCs.",
+    "summary": "Neha Khoda outlines a bullish 2027 outlook for U.S. credit but flags significant risks. She cites a projected 7% default rate for private credit versus 4% in leveraged loans and 2.5% in high‑yield, driven by a record‑high three‑year maturity wall and rising rates. AI is a double‑edged sword: hardware, utilities, metals and industrial machinery benefit, while software, services and BDCs face disintermediation. Decompression is expected as investors shift toward higher quality, low‑duration assets, raising spreads on high‑yield and loans while lowering IG spreads. Khoda stresses that contagion from lower‑quality issuers to higher‑quality segments is currently low due to solid fundamentals and disciplined pricing.\n\nKey data points include the 7% private‑credit default forecast, the 8% issuer default rate for this year, the 6.5–6.8% range for current private‑credit defaults, and the 4% leveraged‑loan default rate. She also notes that more than 70% of loan maturities over the next two years are B3 and below, compared to over 60% of high‑yield maturities being double‑B.\n\nThe discussion highlights the importance of monitoring the maturity wall, AI sector dynamics, and the shift toward private credit as a potential contagion vector.",
+    "key_themes": [
+      "Private Credit Default Risk",
+      "AI Impact on Credit Sub‑sectors",
+      "Decompression and Spread Dynamics"
+    ],
+    "market_signals": [
+      "Projected 7% default rate for private credit in 2027",
+      "8% issuer default rate forecast for this year",
+      "More than 70% of loan maturities over next two years are B3 and below",
+      "High‑yield maturities over next two years are more than 60% double‑B",
+      "Decompression expected with higher spreads on high‑yield and loans, lower on IG"
+    ],
+    "framework_insights": [
+      "Decompression defined as investors gravitating toward higher quality, low‑duration assets",
+      "Private‑credit default rates derived from BDC portfolio price signals",
+      "Maturity wall and rate environment jointly determine default risk",
+      "AI tailwinds concentrated at the hardware infrastructure layer, headwinds at software and services",
+      "Contagion risk assessed through fundamentals and market pricing discipline"
+    ],
+    "market_relevance": "Investors should monitor the steepening maturity wall and rising rates as catalysts for private‑credit distress, while recognizing AI’s selective benefits and risks across sub‑sectors."
+  },
+  {
+    "id": "5afe56f7c729de9389cae531e36fc725",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+    "description": "<p>Last month, a team at Bloomberg Economics, led by our Chief US Economist Anna Wong released the Bloomberg Price Project &mdash; a newly-created index that tracks inflation. By drawing from &ldquo;alternative data&rdquo; &mdash; including things like USDA surveys, vehicle transactions, rental listings, software and hardware purchases, etc. &mdash; the BPP draws an incredibly detailed picture of price trends in the economy, and in effect, helps explain which parts of the economy are running hot and which parts are cooling. Ahead of today's CPI report, we talk to Wong about how her team put the BPP together, how the BPP data compares with the official CPI reading, the mystery of hedonics, and what's going on with the Bureau of Labor Statistics right now.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-08/leaving-jobs-vacant-costs-cities-more-than-hiring-study-shows?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Leaving Jobs Vacant Costs Cities More Than Hiring, Study Shows</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Fed Raises Rates, Projects Two Additional Hikes in 2027</a></p> <p>Only <a href=\"http://Bloomberg.com\">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-10",
+    "week": "2026-W50",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/587b26f7-970f-4b72-90db-b51b0142968b/transcript?format=TextWithTimestamps&t=1796845269",
+    "episode_url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+    "type": "podcast",
+    "duration_secs": 2654,
+    "transcript_length": 35127,
+    "speaker": "Anna Wong — Chief U.S. Economist, Bloomberg Economics",
+    "one_line_summary": "Bloomberg’s Price Project offers a high‑frequency, granular alternative to BLS CPI, covering 87% of the basket and updating daily to give clients a faster, more detailed view of inflation.",
+    "summary": "Anna Wong explains Bloomberg’s Price Project (BPP), a real‑time, high‑frequency effort to recreate the U.S. CPI using alternative data. The project began after a client request and aims to serve as a hedge to official statistics, especially if trust in the BLS erodes. BPP collects millions of prices each month from over 100 sources, including credit‑card transaction data, USDA grocery prices, regulatory filings, and a proprietary prescription‑drug database. It covers 87% of the CPI basket, with the remaining 13% expected to be filled in the next six months. Unlike other private indices, BPP publishes about 1,000 line items versus BLS’s 200, providing unprecedented granularity. The project deliberately avoids modeling to forecast the official CPI; instead it focuses on measurement, though it has already outperformed consensus in core CPI forecasts. The BPP updates its headline ticker daily, offering a near‑real‑time inflation gauge that will be ready before the official BLS release.\n\nThe discussion also touches on Fed policy expectations: inflation remains above the 2% target, some Fed members consider a 50‑basis‑point hike, while others argue that a trim‑mean view suggests more wiggle room. The podcast highlights the importance of hedonic adjustments in BLS methodology, especially for volatile items like women’s overcoats, and notes that private sector indices often struggle to replicate these adjustments.\n\nKey themes include the value of alternative data for inflation measurement, the trade‑off between modeling and measurement, the importance of granularity, and the role of hedonic adjustments in official statistics.",
+    "key_themes": [
+      "Alternative inflation measurement",
+      "Granularity vs. public statistics",
+      "Hedonic adjustments"
+    ],
+    "market_signals": [
+      "Inflation is running above the 2% target",
+      "Some Fed members are considering a 50 basis‑point hike",
+      "BPP covers 87% of the CPI basket, with 13% missing",
+      "BPP updates its headline ticker daily",
+      "BPP’s core CPI forecast has beaten consensus"
+    ],
+    "framework_insights": [
+      "Hedonic adjustments are critical for accurate CPI; private indices must replicate them to match official data",
+      "Granularity (1,000 line items vs. 200) allows more precise identification of volatile components",
+      "Measurement projects should focus on data collection and methodology replication rather than modeling the official release",
+      "Private sector indices can provide faster, more detailed inflation signals, useful for hedging and forecasting",
+      "Data sourcing from diverse, high‑frequency feeds (credit‑card, regulatory, prescription drugs) is essential for a comprehensive alternative CPI"
+    ],
+    "market_relevance": "Investors can use BPP’s daily updates to anticipate CPI releases and adjust exposure to inflation‑sensitive assets, while the discussion on Fed policy signals potential rate hikes that could impact bond yields and equity valuations."
+  },
+  {
+    "id": "ed0652692e5853800c73e13a2711645e",
+    "source_id": "invest_like_the_best",
+    "source_name": "Invest Like the Best",
+    "source_org": "Colossus",
+    "source_color": "#6366f1",
+    "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+    "description": "My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own.\n\nNow they run a 23-person lab betting against what they call the end of history, the idea that AI has become just a race for compute. We get into why they think models are thousands of times less data efficient than humans, how closing that gap could unlock a $10 trillion robotics market, and the megakernels they use to squeeze more out of every GPU.\n\nWhen I asked people which founders they were most excited about, these two came up more than anyone, and I can't wait to see what Flapping Airplanes becomes. I hope you enjoy this great conversation.\n\nFor the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠here⁠⁠⁠⁠.\n\n-----\n\nBecome a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus.\n\n-----\n\nTrusted by thousands of businesses, ⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel.\n\n-----\n\n⁠⁠⁠⁠Rogo⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠.\n\n-----\n\nEditing and post-production work for this episode was provided by ⁠⁠⁠⁠The Podcast Consultant⁠⁠⁠⁠.\n\nTimestamps:\n\n\n\n(00:02:15) Flapping Airplanes’ Bet on Efficiency\n\n(00:08:06) The Limits of Today’s Scaling Recipe\n\n(00:14:03) Rethinking How Models Are Trained\n\n(00:20:24) What AI Efficiency Unlocks\n\n(00:24:32) Why Humans Learn From Less\n\n(00:32:52) How Megakernels Keep GPUs Busy\n\n(00:41:25) Designing Models Around Hardware\n\n(00:46:19) Building a Different Frontier Lab\n\n(00:52:23) Inside a 23-Person Team\n\n(00:55:46) The Big Labs’ Scale Advantage\n\n(00:58:47) What AI Could Do for America\n\n(01:01:05) The Bull Case for Compute\n\n(01:05:44) How Flapping Airplanes Got Started\n\n(01:13:05) Turning Students Into Founders\n\n(01:18:58) Fundraising and Finding Tailwinds\n\n(01:24:33) Why Talent Clusters Matter\n\n(01:31:24) The Kindest Thing",
+    "published": "2026-12-10",
+    "week": "2026-W50",
+    "audio_url": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+    "transcript_url": null,
+    "episode_url": "https://colossus.com/episode/the-efficiency-frontier/",
+    "type": "podcast",
+    "duration_secs": 5654,
+    "transcript_length": 48548,
+    "speaker": "Ben & Asher Spector — Founders, Flapping Airplanes",
+    "one_line_summary": "Flapping Airplanes argues that AI’s next frontier is data and compute efficiency, not sheer scale, and that vertical integration and generalization are key to unlocking value in data‑scarce domains.",
+    "summary": "The interview highlights several AI platforms—Ramp, WorkOS, Rogo, and Flapping Airplanes—each positioning themselves as enablers of efficiency and enterprise readiness. Ramp claims to save businesses 5% annually and that its customers grow 3.2× faster than the average American business, with 70,000 customers including Visa and Stripe. WorkOS offers core enterprise capabilities (SSO, SCIM, RBAC, audit logs) to accelerate adoption. Rogo focuses on secure, compliant AI agents for financial institutions. Flapping Airplanes, founded by a 23‑person team, emphasizes data and compute efficiency, arguing that scaling laws can be bent to achieve high performance with human‑scale data, especially in robotics and other data‑scarce fields. The speakers discuss scaling laws, the importance of reasoning as a new scaling axis, and the risk of overfitting to benchmarks, advocating for a “atheist‑like” approach that decomposes progress into measurable layers.\n\nKey themes include the tension between scaling by compute versus scaling by data efficiency, the role of vertical integration in AI startups, the importance of generalization over benchmark performance, and the strategic positioning of AI platforms around enterprise needs.\n\nThe conversation underscores that AI progress is not merely about more GPUs but about smarter use of data and compute, and that platforms offering enterprise‑ready infrastructure can capture value by reducing friction for adoption.\n",
+    "key_themes": [
+      "Data & Compute Efficiency",
+      "Enterprise AI Adoption",
+      "Scaling Laws & Generalization"
+    ],
+    "market_signals": [
+      "Ramp saves businesses 5% annually on average",
+      "Ramp customers grow 3.2× faster than the average American business",
+      "Ramp has 70,000 customers including Visa, Stripe, and others",
+      "WorkOS provides SSO, SCIM, RBAC, audit logs on day zero",
+      "Flapping Airplanes claims to be the most vertically integrated AI company with 23 people"
+    ],
+    "framework_insights": [
+      "Scaling laws: more compute and data leads to better models, but efficiency can bend the law",
+      "Data efficiency is critical in data‑scarce domains like robotics, where internet‑scale data is unavailable",
+      "Reasoning is a new scaling axis, enabling models to use many tokens to think before answering",
+      "Generalization matters more than benchmark performance; overfitting to tests misleads progress",
+      "An \"atheist‑like\" approach decomposes AI progress into measurable layers, avoiding mythic assumptions"
+    ],
+    "market_relevance": "Investors should note that AI platforms focusing on data and compute efficiency, rather than sheer scale, may unlock value in niche, data‑scarce sectors, while enterprise‑ready solutions like Ramp and WorkOS can capture market share by reducing adoption friction."
+  },
+  {
+    "id": "a3db5dc7044a48d6b3e432dddc169e7d",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Live Insights: Investment Trend or Passing Fad? Assessing Four Recent Market Themes",
+    "description": "ISG Co-Heads Farshid Asl and Matt Weir are joined by Sharmin Mossavar-Rahmani, former Chief Investment Officer of Wealth Management and Head of ISG, in her final Live Insights appearance. They discuss four ideas the group has resisted: overweighting emerging market equities relative to the US, allocating to commodities such as gold, owning Bitcoin, and adopting the Total Portfolio Approach (TPA). \n\nFind Private Wealth Management’s latest Insights on the markets and investing here: https://pwm.gs.com/nam/en-us/insights/markets-and-investing?gsid=10643&amp;cmp=PIA&amp;chl=og&amp;plt=yt&amp;obj\n\nDate of recording: November 20, 2026\n\nPast performance is not indicative of future results, which may vary. Returns may increase or decrease as a result of currency fluctuations. These forecasts are estimated, based on assumptions, and are subject to significant revision and may change materially as economic and market conditions change. \n\nInvestment Strategy Group. The Investment Strategy Group, part of the Asset & Wealth Management business (“AWM”) of Goldman Sachs, focuses on asset allocation strategy formation and market analysis for GS Wealth Management. Forecasts expressed are based on material assumptions subject to change, and should not be interpreted as providing guarantees Any information that references ISG represents the views of ISG, is not financial research, and is not a product of GS Global Investment Research (“GIR”) or Goldman Sachs Asset Management and may vary significantly from views expressed by individual portfolio management teams within AWM, or other groups at Goldman Sachs.\n\nThis material is intended for educational purposes only and is provided solely on the basis that it will not constitute investment advice and will not form a primary basis for any personal or plan’s investment decisions. While it is based on information believed to be reliable, no warranty is given as to its accuracy or completeness and it should not be relied upon as such. Goldman Sachs is not a fiduciary with respect to any person or plan by reason of providing the material herein, information and opinions expressed by individuals other than Goldman Sachs employees do not necessarily reflect the view of Goldman Sachs. This material may not, without Goldman Sachs’ prior written consent, be (i) copied, photocopied or duplicated in any form, by any means, or (ii) distributed to any person that is not an employee, officer, director, or authorized agent of the recipient. This material is not an offer or solicitation with respect to the purchase or sale of any security in any jurisdiction. Investing involves risk, including the potential loss of money invested. Past performance does not guarantee future results. Neither asset diversification or investment in a continuous or periodic investment plan guarantees a profit or protects against a loss. Information and opinions provided herein are as of the date of this material only and are subject to change without notice.\n\n© 2026 Goldman Sachs. All rights reserved.",
+    "published": "2026-12-10",
+    "week": "2026-W50",
+    "video_id": "7pLbzKt8Ks8",
+    "episode_url": "https://www.youtube.com/watch?v=7pLbzKt8Ks8",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 3046,
+    "speaker": "Sharmin Mossavar-Rahmani — former Chief Investment Officer of Wealth Management and Head of ISG",
+    "one_line_summary": "ISG resists four popular market themes: overweighting emerging market equities, allocating to commodities such as gold, owning Bitcoin, and adopting the Total Portfolio Approach.",
+    "summary": "The transcript notes that ISG Co‑Heads Farshid Asl and Matt Weir discuss four ideas the group has resisted: overweighting emerging market equities relative to the US, allocating to commodities such as gold, owning Bitcoin, and adopting the Total Portfolio Approach (TPA). No specific market data or actionable signals are provided in the discussion. The focus is on the group's stance against these themes rather than on detailed market analysis.",
+    "key_themes": [
+      "Overweighting emerging market equities relative to the US",
+      "Allocating to commodities such as gold",
+      "Owning Bitcoin"
+    ],
+    "market_signals": [],
+    "framework_insights": [],
+    "market_relevance": "The discussion highlights ISG’s caution toward these popular strategies, indicating that investors should critically evaluate their exposure to emerging markets, commodities, Bitcoin, and holistic portfolio approaches in the current environment."
+  },
+  {
+    "id": "e9f07bd0f1ef5e1ff193f6404a768264",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Harvey CEO Winston Weinberg on the Future of Legal and Professional Services",
+    "description": "Artificial intelligence (AI) is beginning to change not only how lawyers work, but also how legal services are priced, delivered, and scaled, says Winston Weinberg, co-founder and CEO of Harvey. He examines the rise of legal AI, the shift toward new business models, and what law firms must do to remain competitive. Weinberg speaks with Susie Scher, senior advisor in the Capital Solutions Group in Goldman Sachs Global Banking & Markets, on an episode of Talks at GS. \n\nThis episode was recorded on November 18, 2026 at The Goldman Sachs Private Innovative Company Conference.\n\nAlso available on Spotify (https://click.gs.com/duip) and Apple Podcasts (https://click.gs.com/rc7p).\n\nThe opinions and views expressed herein are as of the date of publication, subject to change without notice, and may not necessarily reflect the institutional views of Goldman Sachs or its affiliates. The material provided is intended for informational purposes only, and does not constitute investment, legal, or tax advice, a recommendation from any Goldman Sachs entity to take any particular action or be used as a basis for any other investment decision, or an offer or solicitation to purchase or sell any securities or financial products.  Any forward-looking statements, case studies, computations or examples set forth herein are for illustrative purposes only. Past performance is not indicative of future results. Neither Goldman Sachs nor any of its affiliates make any representations or warranties, express or implied, as to the accuracy or completeness of the statements or information contained herein and disclaim any liability whatsoever for reliance on such information for any purpose.  Each name of a third-party organization mentioned is the property of the company to which it relates, is used here strictly for informational and identification purposes only and is not used to imply any sponsorship, affiliation, endorsement, ownership or license rights between any such company and Goldman Sachs. This material should not be copied, distributed, published, or reproduced in whole or in part or disclosed by any recipient to any other person without the express written consent of Goldman Sachs.  \n\nA transcript is provided for convenience and may differ from the original video or audio content.  Goldman Sachs is not responsible for any errors in the transcript.\n\n©2026 Goldman Sachs. All rights reserved.",
+    "published": "2026-12-10",
+    "week": "2026-W50",
+    "video_id": "K-AxRf3HSIc",
+    "episode_url": "https://www.youtube.com/watch?v=K-AxRf3HSIc",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 2414,
+    "speaker": "",
+    "one_line_summary": "Harvey CEO Winston Weinberg discusses the impact of AI on legal services.",
+    "summary": "The episode features Winston Weinberg, co‑founder and CEO of Harvey, speaking with Susie Scher of Goldman Sachs about how artificial intelligence is changing the way lawyers work, pricing, delivery, and scaling of legal services. The discussion highlights the rise of legal AI, the shift toward new business models, and the actions law firms must take to stay competitive. No specific data, numbers, or actionable market signals are provided in the transcript.",
+    "key_themes": [
+      "AI in legal services",
+      "Business model evolution",
+      "Competitive strategy for law firms"
+    ],
+    "market_signals": [],
+    "framework_insights": [],
+    "market_relevance": "The conversation signals a broader industry shift toward AI‑driven legal services, which may influence future investment opportunities in legal tech and related service providers."
+  },
+  {
     "id": "8e0da4ae03bac48ae955e1b4477bcc5a",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
@@ -545,6 +719,46 @@
       "Democratizing access to capital markets can address wealth inequality over time."
     ],
     "market_relevance": "The discussion highlights how fintech platforms can accelerate early investing and wealth accumulation, offering investors a new lens on the long‑term benefits of market participation and the potential for fintech‑enabled philanthropy to reshape capital allocation."
+  },
+  {
+    "id": "12926378f7c8792d55ad7c0d831225d8",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "Bing Gordon on the Gamification of Everything (Correct)",
+    "description": "<p>The games Electronic Arts released during Bing Gordon's tenure as chief creative officer are pretty legendary &mdash; The Sims and Madden to name just two. Gordon believes video games have a lot to teach us about life and business, and today he talks to us about his long career in video game development and how it influenced his later career as a venture capitalist (at Kleiner Perkins) and even helped him come up with what is likely his most famous idea &mdash; Amazon Prime. We also talk about how AI will reshape the gaming industry and his new book Everybody Wins: What Games Teach Us About Making Products People Love.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing</a><br /><a href=\"https://www.bloomberg.com/news/newsletters/2026-12-03/amazon-google-play-the-long-game-to-rival-nvidia-on-ai-chips?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Amazon, Google Play the Long Game in Vying for Nvidia&rsquo;s AI Chip Business</a></p> <p>Only <a href=\"http://Bloomberg.com\">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p> <p>(Corrects episode by updating Bing Gordon&rsquo;s former role at Electronic Arts)</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-04",
+    "week": "2026-W49",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fab5200e-5b47-4f34-913a-b51500f073b7/transcript?format=TextWithTimestamps&t=1796932323",
+    "episode_url": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything",
+    "type": "podcast",
+    "duration_secs": 3096,
+    "transcript_length": 50409,
+    "speaker": "Bing Gordon — former general partner at Kleiner Perkins, co‑author of Everybody Wins",
+    "one_line_summary": "Gamification is a powerful retention tool that turns everyday activities into engaging, feedback‑rich experiences, but it must be applied thoughtfully to avoid addiction and to truly add value.",
+    "summary": "Bing Gordon discusses how game design principles—such as streaks, badges, and instant feedback—have migrated from video games to a wide range of products, from Foursquare to Duolingo to Amazon Prime. He explains that the core of gamification is motivation: giving users a clear goal, a sense of progress, and social recognition. Gordon also touches on the challenges of modern game development, noting that blockbuster titles now aim for 100‑hour playtimes and continuous content layers, which drive up costs and development time. He highlights the potential of AI to reduce the time artists spend creating worlds, and he stresses the importance of asking deep, open‑ended questions to foster learning and engagement, whether with children, employees, or customers.\n\nKey data points include a 76% female, average‑age‑46 user base for Club Pogo; a personal trainer costing $150–$200 per hour; and Amazon Prime customers buying an average of 50 items a year, saving half an hour of travel time per purchase. Gordon also notes that Duolingo rewards users for seven days of consecutive study, and that a chess player on chess.com has \"wasted an ungodly amount of hours\".\n\nThe conversation underscores that gamification can be a double‑edged sword: it can drive retention and engagement, but it can also create addictive loops if not aligned with genuine value.",
+    "key_themes": [
+      "Gamification & Retention",
+      "Motivation & Feedback Loops",
+      "Content Layering & Development Costs"
+    ],
+    "market_signals": [
+      "76% female, average age 46 user base for Club Pogo",
+      "Personal trainer costs $150–$200 per hour",
+      "Amazon Prime customers buy 50 items a year, saving half an hour travel time per purchase",
+      "Duolingo rewards users for 7 days of consecutive study",
+      "Chess.com users \"wasted an ungodly amount of hours\""
+    ],
+    "framework_insights": [
+      "Gamification is fundamentally a retention strategy that uses streaks, badges, and instant feedback to keep users engaged",
+      "Motivation can be directed toward existing interests or new activities; the key is to align game mechanics with the user’s intrinsic goals",
+      "Content layering—adding more scenes, levels, or features over time—extends playtime but also increases development complexity and cost",
+      "Believability in games requires characters and environments that react realistically, which demands iterative testing and refinement",
+      "AI can accelerate world creation by automating asset generation, reducing the bottleneck of manual artist work"
+    ],
+    "market_relevance": "Understanding how gamification drives user retention and engagement helps investors assess the long‑term value of platforms that rely on behavioral economics, while the rising costs of content layering in games signal potential pressure on margins for studios chasing extended playtime."
   },
   {
     "id": "6d7cfe24cec1f8cfee98e326d5fb5251",
