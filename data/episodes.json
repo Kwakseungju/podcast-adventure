@@ -1,5 +1,107 @@
 [
   {
+    "id": "84963202cc313f61a927a51200fdcf82",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+    "description": "<p>Let's say you want to train a model. Or let's say you need some access to GPUs. You know that there are all these clouds out there selling access, but figuring out how to rent capacity from them might be difficult. Modal is a startup that allows anyone to register an account and immediately get access to GPUs. But that means they themselves have to go out and secure access to the compute that they then re-sell. Today, we talk to the Modal's co-founder and CEO Erik Bernhardsson about building out a company that offers cloud infrastructure for AI compute, which involves cutting deals with neoclouds, some of which we've never even heard of. We also talk about the sorts of customers his company serves (from biotech to meteorology services), GPU rental group chats, why the demand for open-source models will eventually increase, why the GPU market is not unlike the freight brokerage market, and if chip prices are actually going down.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-15/morgan-stanley-goldman-data-center-debt-fees-top-energy-deals?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Morgan Stanley, Goldman Data Center Debt Fees Top Energy</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">AI Data Center Tax Pushed by Progressive, Moderate Democrats</a></p> <p>Only <a href=\"http://bloomberg.com/\">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-17",
+    "week": "2026-W51",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f2baaa70-2619-4ea0-8b0b-b5220152993f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f2baaa70-2619-4ea0-8b0b-b5220152993f/transcript?format=TextWithTimestamps&t=1797453695",
+    "episode_url": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute",
+    "type": "podcast",
+    "duration_secs": 3032,
+    "transcript_length": 57237,
+    "speaker": "Eric Bernhardson — co-founder and CEO of modal.com",
+    "one_line_summary": "AI compute demand is outpacing supply, forcing GPU providers to hedge via long‑term contracts and higher upfront payments, while modal.com offers a liquid, on‑demand alternative that masks underlying volatility.",
+    "summary": "The episode centers on the mismatch between soaring AI capital expenditure and the limited, fragmented GPU supply chain. Citigroup’s forecast shows AI CapEx rising into 2027, with 2026 spending exceeding a trillion dollars across high‑yield, investment‑grade, loans and ABS. Modal’s CEO explains how the company sources GPUs from 30 different “neoclouds” and hyperscalers, using a mix of fixed‑term reservations, spot and on‑demand capacity, and batch jobs to create a liquid market. He notes that credit markets pulling back on neoclouds has pushed prepayment requirements up to 40–50% on multi‑year contracts, forcing customers to choose shorter‑term, higher‑cost deals. The discussion also highlights the absence of a true GPU spot market and the thinness of the market outside hyperscalers.\n\nKey data points include: AI CapEx forecasts still rising for 2027; 2026 AI spending >$1 trillion; modal can deliver 100 GPUs in seconds, 1,000 in minutes, 10,000 in months; prepayment on 3‑year deals now 30–50%; and the lack of a real spot market for GPUs.",
+    "key_themes": [
+      "GPU supply constraints",
+      "AI capital expenditure",
+      "Credit market impact on compute pricing"
+    ],
+    "market_signals": [
+      "CapEx forecasts for AI still going up for 2027",
+      "In 2026, AI raised more than a trillion dollars across high yield, investment grade, loans, ABS, all that stuff",
+      "Modal can typically give you 100 GPUs in a few seconds, 1,000 GPUs in a couple of minutes, 10,000 GPUs requires a call and a couple of months",
+      "Prepayment on three‑year deals has risen to 40–50% from near zero two years ago",
+      "There is no real GPU spot market; the market is very thin outside of hyperscalers"
+    ],
+    "framework_insights": [
+      "Modal’s model shows how aggregating fixed‑term, spot, and batch capacity can create a liquid market from an otherwise illiquid commodity",
+      "Credit tightening forces compute providers to shift risk onto customers via higher upfront payments, illustrating the capital efficiency trade‑off for startups",
+      "The GPU supply chain is highly fragmented, with 300 neoclouds and a long tail of former crypto miners, making direct sourcing unpredictable",
+      "Pricing volatility can be hedged by long‑term reservations and dynamic scaling, a principle applicable to any commodity with supply constraints",
+      "The absence of a true spot market means that observed price indices may not reflect real-time supply‑demand dynamics"
+    ],
+    "market_relevance": "Investors should watch AI CapEx trends and GPU pricing indices for signals of supply strain, while noting that higher upfront payments and short‑term contracts may compress margins for AI‑heavy firms."
+  },
+  {
+    "id": "789a2c31a91368bc9181bae8c68ef731",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Sizing Downside Risks to AI Earnings Boom in 2027",
+    "description": "Is Big Tech caught in an unsustainable AI earnings bubble, or are markets navigating a phase of cyclical overearning past peak buildout?\n\nTony Pasquariello, global head of hedge fund coverage, Josh Schiffrin, global head of risk, and Dominic Wilson, senior advisor in Goldman Sachs Research, discuss whether Big Tech is overearning, what happens past peak AI capex, why 5-year Treasuries and real yields look compelling, and their high-conviction predictions for the year ahead.\n \nClients can access the weekly episodes on Goldman Sachs Marquee, our digital platform for institutional investors.\n \nRecorded on December 15, 2026.",
+    "published": "2026-12-17",
+    "week": "2026-W51",
+    "video_id": "Fs9VVTVB6cc",
+    "episode_url": "https://www.youtube.com/watch?v=Fs9VVTVB6cc",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 628,
+    "speaker": "",
+    "one_line_summary": "The episode discusses whether Big Tech is overearning from AI and the implications for future earnings and capital allocation.",
+    "summary": "The panel, consisting of Tony Pasquariello, Josh Schiffrin, and Dominic Wilson, examines whether Big Tech is caught in an unsustainable AI earnings bubble or if markets are navigating a phase of cyclical overearning past peak buildout. They discuss the potential overearning of Big Tech, the impact of peak AI capex, and the attractiveness of 5‑year Treasuries and real yields. The episode also highlights high‑conviction predictions for the year ahead and is available on Goldman Sachs Marquee for institutional investors.",
+    "key_themes": [
+      "AI earnings bubble",
+      "Peak AI capex",
+      "5‑year Treasuries and real yields"
+    ],
+    "market_signals": [],
+    "framework_insights": [],
+    "market_relevance": "The discussion signals that investors should monitor AI earnings sustainability and capital allocation trends, as well as consider the appeal of short‑term Treasuries in the current environment."
+  },
+  {
+    "id": "5b3d251dedce2aa38ea73813e1562787",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
+    "description": "As central banks shift policy and bonds move more closely with stocks, macro investing has new opportunities, says Ken Tropin, founder and chairman of Graham Capital Management. On the Goldman Sachs Exchanges: Great Investors podcast, he notes that bonds are providing less portfolio diversification amid elevated inflation, making cash more attractive in the short run. Meanwhile higher borrowing costs are “an overhang” for companies building artificial intelligence. He also discusses the risks to bonds from elevated US deficits and his views on hedge fund risk management. Tropin spoke with Tony Pasquariello, global head of hedge fund coverage for Goldman Sachs Global Banking & Markets. \n\n[00:00] Introduction \n[00:57] Macro opportunities amid volatility \n[02:56] AI investment and financing risks \n[05:36] How Graham manages portfolio risk \n[08:48] Inflation, energy, and bond markets \n[13:25] Combining systematic and discretionary trading \n[16:08] Planning for the next generation \n[17:40] Giving back and investor resilience\n\nAlso available on Spotify  ( https://click.gs.com/myyr ) and Apple Podcasts ( https://click.gs.com/7x11 ).\n\nThis episode was recorded on December 8, 2026.\n\nThe opinions and views expressed herein are as of the date of publication, subject to change without notice, and may not necessarily reflect the institutional views of Goldman Sachs or its affiliates. The material provided is intended for informational purposes only, and does not constitute investment, legal, or tax advice, a recommendation from any Goldman Sachs entity to take any particular action or be used as a basis for any other investment decision, or an offer or solicitation to purchase or sell any securities or financial products.  Any forward-looking statements, case studies, computations or examples set forth herein are for illustrative purposes only. Past performance is not indicative of future results. Neither Goldman Sachs nor any of its affiliates make any representations or warranties, express or implied, as to the accuracy or completeness of the statements or information contained herein and disclaim any liability whatsoever for reliance on such information for any purpose.  Each name of a third-party organization mentioned is the property of the company to which it relates, is used here strictly for informational and identification purposes only and is not used to imply any sponsorship, affiliation, endorsement, ownership or license rights between any such company and Goldman Sachs. This material should not be copied, distributed, published, or reproduced in whole or in part or disclosed by any recipient to any other person without the express written consent of Goldman Sachs.\n\nA transcript is provided for convenience and may differ from the original video or audio content.  Goldman Sachs is not responsible for any errors in the transcript. \n\n©2026 Goldman Sachs. All rights reserved.",
+    "published": "2026-12-17",
+    "week": "2026-W51",
+    "video_id": "lEKlw3C6aBE",
+    "episode_url": "https://www.youtube.com/watch?v=lEKlw3C6aBE",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 2923,
+    "speaker": "Ken Tropin — Founder and Chairman, Graham Capital Management",
+    "one_line_summary": "Bonds are losing diversification value amid inflation, making cash a short‑term safe haven while AI companies face higher borrowing costs and bond risks from US deficits.",
+    "summary": "Ken Tropin discusses how central bank policy shifts and the closer co‑movement of bonds and stocks are creating new macro opportunities. He notes that bonds are providing less portfolio diversification amid elevated inflation, making cash more attractive in the short run. Higher borrowing costs are an \"overhang\" for companies building artificial intelligence, and he highlights risks to bonds from elevated U.S. deficits and hedge fund risk management practices.",
+    "key_themes": [
+      "Bond diversification erosion",
+      "Cash as short‑term haven",
+      "AI financing risks"
+    ],
+    "market_signals": [
+      "Bonds are providing less portfolio diversification amid elevated inflation",
+      "Cash is more attractive in the short run",
+      "Higher borrowing costs are an \"overhang\" for AI companies"
+    ],
+    "framework_insights": [
+      "Central banks shifting policy can align bond and stock movements, creating new macro opportunities",
+      "Elevated inflation reduces bond diversification benefits, prompting a shift to cash",
+      "Higher borrowing costs can act as a drag on AI company valuations"
+    ],
+    "market_relevance": "Investors should monitor bond diversification trends and cash allocation, assess AI company exposure to rising borrowing costs, and consider U.S. deficit levels as a bond risk factor."
+  },
+  {
     "id": "d8bd06fbd4018a213b03de3b3e812583",
     "source_id": "in_good_company",
     "source_name": "In Good Company",
@@ -26,6 +128,126 @@
     "market_signals": [],
     "framework_insights": [],
     "market_relevance": "The discussion highlights the strategic shift toward open AI models and the importance of securing AI infrastructure, which could influence investment decisions in AI and cybersecurity sectors."
+  },
+  {
+    "id": "3964a36d772c1e6adab6e9e6b319757a",
+    "source_id": "view_from_apollo",
+    "source_name": "The View from Apollo",
+    "source_org": "Apollo Global Management",
+    "source_color": "#a855f7",
+    "title": "Viewpoint 2027: Torsten Slok’s Macro Outlook",
+    "description": "Apollo Chief Economist Torsten Slok joins us to kick off a series of conversations on the key trends expected to shape private markets investing in 2027. In this episode, Torsten discusses the Fed’s latest interest rate hike and why, with inflation still running above target, rates may stay higher for longer (but maybe not higher from here). He also unpacks emerging risks to the AI spending boom, why he worries the Fed could repeat the ECB’s 2011 “mistake,” as well as his top book pick of the year. To learn more about Torsten’s views on the year ahead, explore his recently launched outlook at apollo.com/outlook. There you will also find 2027 viewpoints by asset class and geography starting in January.",
+    "published": "2026-12-16",
+    "week": "2026-W51",
+    "audio_url": "https://media.blubrry.com/theviewfromapollo/ins.blubrry.com/theviewfromapollo/APO26100_Outlooks_Torsten_v4_261215.mp3",
+    "transcript_url": null,
+    "episode_url": "https://podcast.show/theviewfromapollo/episode/156338007/",
+    "type": "podcast",
+    "duration_secs": 1505,
+    "transcript_length": 29318,
+    "speaker": "Torsten Slock — Chief Economist, Apollo Global Management",
+    "one_line_summary": "Inflation remains above 2% at 3%, prompting the Fed to raise rates, while AI‑driven growth risks slowing, creating a cautious outlook for 2027.",
+    "summary": "Torsten Slock explains that inflation has stayed above the Fed’s 2% target since 2021, with current inflation at 3%, leading the Fed to raise rates by 25 basis points and likely continue hikes to cool the economy. He highlights the divergence between core PCE and core CPI, noting that core inflation still runs around 3% and that the Fed’s focus on core measures complicates policy decisions. Slock also discusses the role of oil prices, noting the 2026 Middle East conflict as a driver of inflation and a potential risk for 2027. He stresses that employment remains near the Fed’s target of 4% unemployment, supporting the case for higher rates. Finally, he warns that AI‑driven growth, which contributed roughly 1% of GDP growth in 2026, may slow due to higher data‑center costs, supply constraints, and weaker returns outside the tech sector, potentially impacting both equity markets and GDP.\n\nKey data points include inflation at 3%, core PCE 50 basis points above CPI, unemployment at 4–4.1%, and the Fed’s 25 basis point rate hike.\n\nSlock also draws a parallel to the ECB’s 2011 mistake, suggesting the Fed might overreact to inflation without considering forward‑looking indicators such as data‑center credit spreads.\n",
+    "key_themes": [
+      "Fed rate policy and inflation",
+      "AI‑driven growth risks",
+      "Oil price and geopolitical risk"
+    ],
+    "market_signals": [
+      "Inflation is 3% versus the Fed’s 2% target",
+      "Fed raised rates by 25 basis points after the meeting",
+      "Core PCE is 50 basis points higher than CPI",
+      "Unemployment rate is 4–4.1%",
+      "Data‑center credit spreads have widened in recent months"
+    ],
+    "framework_insights": [
+      "The Fed’s focus on core inflation excludes food and energy, creating measurement divergence",
+      "AI growth contributed about 1% of GDP growth in 2026, indicating a significant but potentially fragile driver",
+      "High concentration of AI names (~50% of S&P 500) amplifies market sensitivity to AI performance",
+      "Fiscal deficits projected at 5% of GDP for the next decade signal long‑term sustainability concerns",
+      "Comparing the ECB’s 2011 mistake to current AI hype warns against overreliance on backward‑looking inflation data"
+    ],
+    "market_relevance": "Investors should monitor core inflation metrics, data‑center credit spreads, and AI sector performance, as these factors directly influence Fed policy, equity valuations, and GDP growth expectations for 2027."
+  },
+  {
+    "id": "715c348238808a2441af80480476e970",
+    "source_id": "masters_in_business",
+    "source_name": "Masters in Business",
+    "source_org": "Bloomberg",
+    "source_color": "#eab308",
+    "title": "At The Money: Generating Income with ETF Options",
+    "description": "<p> Covered call writing has become a popular strategy used to generate income on stock positions. But it can be complex and time-consuming; wouldn&rsquo;t it be so much easier if there were an ETF for this strategy?</p> <p>Troy Cates is co-founder of NEOS Investments. He built his career using options to generate income within ETFs. NEOS was recently acquired by Goldman Sachs Asset Management.</p> <p>Each week, &ldquo;At the Money&rdquo; discusses an important topic in money management. From portfolio construction to taxes and cutting down on fees, join Barry Ritholtz to learn the best ways to put your money to work.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-16",
+    "week": "2026-W51",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/a6daea38-f835-4d76-b518-b522015b14e5/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a6daea38-f835-4d76-b518-b522015b14e5/transcript?format=TextWithTimestamps&t=1797456485",
+    "episode_url": "https://omny.fm/shows/masters-in-business/at-the-money-generating-income-with-etf-options",
+    "type": "podcast",
+    "duration_secs": 1219,
+    "transcript_length": 19804,
+    "speaker": "Troy Cates — ETF entrepreneur, co‑founder Neos Investments",
+    "one_line_summary": "Neos offers a suite of rules‑based ETF option strategies that generate income, provide downside protection, and enhance fixed‑income returns by harvesting volatility across equities, alternatives, and fixed‑income assets.",
+    "summary": "Troy Cates explains that Neos launched its first income ETF, SPYI, in 2022 and has since expanded to 20 ETFs covering equities, alternatives, and fixed‑income. The firm’s approach is rules‑based: it sells index options with strike selection and notional exposure driven by current volatility, rolling positions at the end of each month. Income comes from option premiums, with a mix of ordinary income, capital gains, qualified dividends, and returning capital that varies yearly. Hedged ETFs such as SPYH use the premium to buy long put spreads for downside protection, while fixed‑income products like CSHI and TLTI combine short‑duration T‑bills or long‑duration 20‑year bonds with deep out‑of‑the‑money put spreads to enhance yields. Alternative‑asset ETFs (IAUI, SLVI, BTCI, NEHI) generate income by writing calls on gold, silver, Bitcoin, and Ethereum, adjusting exposure as volatility shifts. The firm emphasizes that tax treatment is investor‑specific and that the strategies are designed to fit different income needs and risk appetites.\n\nKey arguments include: 1) Income ETFs are not equity replacements but portfolio enhancers; 2) Volatility dictates strike distance and notional; 3) Hedged ETFs smooth returns without zero‑hedge; 4) Fixed‑income ETFs add 1–2.5% over base yields; 5) Alternative‑asset ETFs turn non‑yielding assets into income streams via call writing.",
+    "key_themes": [
+      "Income generation via ETF options",
+      "Volatility‑driven strike selection",
+      "Hedged index structure"
+    ],
+    "market_signals": [
+      "VIX was in the teens a year or two ago, but 23 saw higher volatility, affecting premium levels",
+      "SPYI rolls at the end of the month with a 7–8 week duration to capture premium",
+      "CSHI currently offers a 5% annualized yield distribution, up from 1–1.5% historically",
+      "TLTI adds 2–2.5% annually over the 20‑year bond base yield",
+      "BTCI and NEHI volatility is 3–4 times higher than the S&P, leading to dynamic notional adjustments"
+    ],
+    "framework_insights": [
+      "Rules‑based systematic process: no discretion, strikes and notional set by volatility and other factors",
+      "Volatility dictates both strike distance and notional: higher VIX → further OTM, lower notional; lower VIX → closer OTM, higher notional",
+      "Hedged ETFs use premium to buy long put spreads, providing downside protection without full hedge",
+      "Income ETFs are portfolio enhancers, not replacements, and fit into an income sleeve strategy",
+      "Tax treatment varies yearly; investors must consult advisors for individual impact"
+    ],
+    "market_relevance": "These strategies illustrate how ETFs can now deliver consistent income while managing risk through volatility‑driven option overlays, offering investors a new way to enhance returns in a low‑yield environment."
+  },
+  {
+    "id": "b667efd8086a111d6ffcbf258225dd8e",
+    "source_id": "asia_centric",
+    "source_name": "Asia Centric",
+    "source_org": "Bloomberg Intelligence",
+    "source_color": "#d946ef",
+    "title": "AI Risk, FX Decoupling, China Bounce – 2027 Views",
+    "description": "<p>Asian markets enter 2027 facing a precarious mix of cooling AI momentum, a newly hawkish Federal Reserve, and mounting US liquidity stress. With Korean earnings growth set to slow sharply and credit investors fleeing duration, the regional playbook is shifting away from crowded tech trades.</p> <p>Bloomberg Intelligence strategists Marvin Chen, Stephen Chiu and Timothy Tan join host John Lee on the Asia Centric podcast to share their thoughts on equities, FX and credit for 2027. They debate whether the Fed could be forced back into quantitative easing and why Asian currencies are decoupling from the dollar &ndash; and suggest China&rsquo;s market could be a surprise outperformer.</p> <p>This marks the final Asia Centric episode of 2026, and we will resume in early January. We wish you happy holidays.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-16",
+    "week": "2026-W51",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/a45d8f69-cef6-4198-bb40-b522009566eb/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a45d8f69-cef6-4198-bb40-b522009566eb/transcript?format=TextWithTimestamps&t=1797411956",
+    "episode_url": "https://omny.fm/shows/asia-centric-by-bloomberg-intelligence/ai-risk-fx-decoupling-china-bounce-2027-views",
+    "type": "podcast",
+    "duration_secs": 1459,
+    "transcript_length": 24500,
+    "speaker": "",
+    "one_line_summary": "Asian equities and currencies are outperforming amid AI trade volatility, Fed rate expectations, and widening credit spreads, but risks from AI slowdown and Fed policy uncertainty loom.",
+    "summary": "The discussion highlights that Asian equities remain on track for positive returns, with Taiwan up 36% and Korea up 26% (over 100% at one stage) in December 2026. The AI trade is not over, but risks are rising, especially with the U.S. Congress change and NVIDIA saga. Asian currencies have slid against the dollar, yet the Korean won has outperformed the dollar by 9% while the Taiwan dollar weakened 5%. The Fed’s 25‑basis‑point hike and market pricing of two more hikes in the next six to seven months shape FX expectations, with carry support for the dollar but potential consolidation. Credit markets have suffered, with the IG index in negative territory and high‑yield spreads at 1–2% to 2%, while Asian credit spreads are in the first quartile of historical readings at 144–150 basis points, reflecting duration risk.\n\nKey data points include the 25‑basis‑point Fed hike, the 144–150‑basis‑point credit spread range, Taiwan’s 36% gain, Korea’s 26% gain, and the Korean won’s 9% rise versus the dollar.\n\nThe conversation underscores the importance of monitoring AI trade dynamics, Fed policy ambiguity, and credit spread movements for Asian markets.",
+    "key_themes": [
+      "AI trade risk",
+      "Fed rate expectations",
+      "Credit spread widening"
+    ],
+    "market_signals": [
+      "Taiwan up 36% and Korea up 26% (over 100% at one stage)",
+      "Fed raised rates by 25 basis points and market pricing two more hikes over next six to seven months",
+      "Asian credit spreads are 144–150 basis points, in the first quartile of historical readings",
+      "Korean won up 9% versus the dollar, Taiwan dollar weakened 5%",
+      "Credit spread between 1–3 year bucket and 7–10 year bucket has steepened to 50 basis points"
+    ],
+    "framework_insights": [
+      "AI trade risks are tied to U.S. Congress change and NVIDIA saga, affecting Taiwan and Korea via TSMC correlation",
+      "Fed policy uncertainty creates volatility in the first half of next year, with liquidity stress potential if balance sheet not expanded",
+      "Duration risk is no longer a friend; investors shift to short duration amid rate uncertainty",
+      "Credit spread widening reflects duration exposure and steepening of the yield curve, not just credit quality",
+      "Asian currencies may decouple from dollar as carry and fundamentals diverge"
+    ],
+    "market_relevance": "Investors should watch AI trade developments, Fed rate path, and credit spread movements as they directly influence Asian equity and currency performance and credit risk."
   },
   {
     "id": "88af4364ebcf3adb1060a24ad7e5c4d4",
