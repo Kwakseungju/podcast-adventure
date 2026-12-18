@@ -1,5 +1,103 @@
 [
   {
+    "id": "18a326c346b3f34395483d62ec8dd237",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+    "description": "<p>We said 2025 was remarkable. If you don't remember why, it's because the market was exceptionally robust and defied recession worries. And in some sense, the market defied odds again in 2026. But it's hard not to feel like the vibe shifted and the word that might best describe 2026 is \"volatile.\" That leaves us wondering: What does 2027 hold? Today is our annual episode with two of the top minds at Goldman Sachs &mdash; Jan Hatzius, chief economist and head of research, and Ben Snider, chief US equity strategist &mdash; and we get their take on the year we've had and what they're expecting for 2027. We review the ups and downs of the AI trade in 2026, GTA VI and productivity gains, and why in 2027, they think inflation will be a lot lower.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">JPMorgan Slashes 2027 S&amp;P 500 Target to 7,700 on AI Risks</a></p> <p>Only <a href=\"http://bloomberg.com/\">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-18",
+    "week": "2026-W51",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/de3959e2-dacd-4f20-8a58-b524002a39d6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/de3959e2-dacd-4f20-8a58-b524002a39d6/transcript?format=TextWithTimestamps&t=1797561815",
+    "episode_url": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
+    "type": "podcast",
+    "duration_secs": 3352,
+    "transcript_length": 56244,
+    "speaker": "Ben Snyder — chief U.S. equity strategist at Goldman Sachs",
+    "one_line_summary": "Goldman’s outlook for 2027 sees modest GDP growth, lower inflation, and a deceleration of AI‑driven earnings momentum, with energy easing and a shift toward physical‑asset‑heavy firms as a hedge against AI disruption.",
+    "summary": "Ben Snyder and Jan Hadzias project 2027 growth to be similar to 2026, with global GDP at 2.7‑2.8% and U.S. GDP around 2.5%, slightly slower as AI’s positive impulse wanes and tightening financial conditions add headwinds. Inflation is expected to fall sharply, largely because the energy drag that hurt 2026 growth is likely to reverse. AI spending, which has accounted for about half of S&P 500 earnings growth in 2026, is expected to slow, creating a gap that investors are struggling to price. Productivity growth remains modest at 2.3% annualized, with AI adoption still low—only 25% of U.S. firms overall and 40% of firms with 250+ employees—indicating a long runway for clearer productivity gains. The analysts highlight a strategic shift toward companies with high physical assets and low obsolescence as a way to mitigate AI disruption risk.\n\nKey themes include the deceleration of AI‑driven earnings, the importance of energy dynamics for growth, the persistence of inflationary shocks, the early stage of AI adoption in productivity, and the strategic pivot to physical‑asset‑heavy businesses.\n\n",
+    "key_themes": [
+      "AI‑driven earnings deceleration",
+      "Energy‑driven growth dynamics",
+      "Early‑stage AI adoption and productivity"
+    ],
+    "market_signals": [
+      "NASDAQ opened up 0.29% on Dec 15th",
+      "Global GDP growth 2.7‑2.8% and U.S. GDP 2.5% in 2026",
+      "AI capex accounts for about half of S&P earnings growth in 2026",
+      "Productivity growth 2.3% annualized since Q4 2019",
+      "AI adoption 25% of U.S. firms overall, 40% of firms with 250+ employees"
+    ],
+    "framework_insights": [
+      "AI productivity gains are still early; only a tenth to two‑tenths of recent productivity growth is attributable to AI",
+      "Physical‑asset‑heavy firms offer a moat against AI disruption, balancing lower productivity gains with stability",
+      "AI adoption correlates positively with productivity growth but negatively with labor market outcomes, indicating a trade‑off",
+      "Investors should look for companies that explicitly report AI‑related earnings or cost savings to gauge real impact",
+      "A shift toward high‑asset, low‑obsolescence businesses can mitigate AI disruption risk while maintaining earnings growth"
+    ],
+    "market_relevance": "Investors should monitor AI spending trends and energy price shifts as key drivers of earnings and inflation, and consider tilting toward physical‑asset‑heavy sectors to hedge against AI disruption while awaiting clearer productivity gains."
+  },
+  {
+    "id": "ec77748610dd11812f86b05710bf32df",
+    "source_id": "in_good_company",
+    "source_name": "In Good Company",
+    "source_org": "Norges Bank Investment Management",
+    "source_color": "#14b8a6",
+    "title": "Friday Wrap-Up: Takeaways from 2026",
+    "description": "<p>Nicolai Tangen and Marthe Skaar wrap up not only the week but the whole year. They start with Nicolai's podcast conversation with Arthur Mensch, CEO of the European AI company Mistral, and what it means for Europe to have its own AI provider. Then they look back at 2026 in the markets and how it has been discussed in the fund throughout the year, from AI and interest rates to governance, geopolitics and IPOs, and what Nicolai has learned from CEO dinners around the world. Before the Christmas break, they also share a few personal memories. Tune in!</p><br /><p>Listen to In Good Company with Arthur Mensch: <a href=\"https://podcasts.apple.com/no/podcast/arthur-mensch-building-mistral-europes-ai-independence/id1614211565?i=1000807769212\" rel=\"noopener noreferrer\" target=\"_blank\">https://podcasts.apple.com/no/podcast/arthur-mensch-building-mistral-europes-ai-independence/id1614211565?i=1000807769212</a></p><br /><p>The Friday Wrap-Up is hosted by Marthe Skaar, Chief of Communications and External Relations, together with Nicolai Tangen, CEO of Norges Bank Investment Management. New episodes of In Good Company air every Wednesday, with the Friday Wrap-Up following each week to break it all down.</p><hr /><p style=\"color: grey; font-size: 0.75em;\"> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener noreferrer\" style=\"color: grey;\" target=\"_blank\">acast.com/privacy</a> for more information.</p>",
+    "published": "2026-12-18",
+    "week": "2026-W51",
+    "audio_url": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b2406aede4e58926d9c123c/media.mp3",
+    "transcript_url": null,
+    "episode_url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-takeaways-from-2026",
+    "type": "podcast",
+    "duration_secs": 849,
+    "transcript_length": 1433,
+    "speaker": "",
+    "one_line_summary": "Nicolai Tangen and Marthe Skaar recap the year and discuss AI, interest rates, governance, geopolitics, IPOs, and CEO dinners.",
+    "summary": "The episode opens with Nicolai Tangen’s conversation with Arthur Mensch, CEO of the European AI company Mistral, highlighting Europe’s pursuit of its own AI provider. They then reflect on 2026’s market themes, touching on AI, interest rates, governance, geopolitics, and IPOs, and share lessons learned from CEO dinners worldwide. The hosts also share personal memories before the Christmas break.",
+    "key_themes": [
+      "AI and European independence",
+      "2026 market recap",
+      "CEO dinner insights"
+    ],
+    "market_signals": [],
+    "framework_insights": [],
+    "market_relevance": "The discussion underscores the growing importance of AI in Europe’s strategic positioning and offers a retrospective view of 2026’s market dynamics, useful for contextualizing current investment decisions."
+  },
+  {
+    "id": "cd7bee4f46f0fa8411dc4e7802f27be4",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Oil, Gold, and Copper: The Impact of Geopolitics and AI",
+    "description": "Oil price risks may skew to the upside going into 2027 having sold off materially after US midterm elections, says Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading in Goldman Sachs FICC and Equities. On the Markets podcast, she notes that prices for refined oil products may normalize at a higher level due to pressure on refinery capacity. Kiernan also discusses how geopolitics and artificial intelligence are driving the markets for natural gas, gold, copper, and US power. \n\nAlso available on Spotify (https://click.gs.com/hn4o) and Apple Podcasts (https://click.gs.com/qx2m).\n\nThis episode was recorded on December 16, 2026.\n\nThe opinions and views expressed herein are as of the date of publication, subject to change without notice, and may not necessarily reflect the institutional views of Goldman Sachs or its affiliates. The material provided is intended for informational purposes only, and does not constitute investment advice, a recommendation from any Goldman Sachs entity to take any particular action, or an offer or solicitation to purchase or sell any securities or financial products.  This material may contain forward-looking statements.  Past performance is not indicative of future results. Neither Goldman Sachs nor any of its affiliates make any representations or warranties, express or implied, as to the accuracy or completeness of the statements or information contained herein and disclaim any liability whatsoever for reliance on such information for any purpose.  Each name of a third-party organization mentioned is the property of the company to which it relates, is used here strictly for informational and identification purposes only and is not used to imply any ownership or license rights between any such company and Goldman Sachs. \n\nDisclosures applicable to research with respect to issuers, if any, mentioned herein are available through your Goldman Sachs representative or at http://www.gs.com/research/hedge.html  \n\nGoldman Sachs does not endorse any candidate or any political party.\n\nA transcript is provided for convenience and may differ from the original video or audio content. Goldman Sachs is not responsible for any errors in the transcript. This material should not be copied, distributed, published, or reproduced in whole or in part or disclosed by any recipient to any other person without the express written consent of Goldman Sachs.\n\n© 2026 Goldman Sachs. All rights reserved.",
+    "published": "2026-12-18",
+    "week": "2026-W51",
+    "video_id": "kiAcqwtQPPM",
+    "episode_url": "https://www.youtube.com/watch?v=kiAcqwtQPPM",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 2496,
+    "speaker": "Sarah Kiernan — co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading in Goldman Sachs FICC and Equities",
+    "one_line_summary": "Oil price risks may skew to the upside going into 2027 after a post‑midterm sell‑off, with refined products likely to normalize at higher levels due to refinery capacity pressure.",
+    "summary": "Sarah Kiernan notes that oil prices have fallen materially after the US midterm elections but are expected to move higher into 2027. She highlights that refined oil products may see a normalization at a higher level because of pressure on refinery capacity. Kiernan also points out that geopolitics and artificial intelligence are influencing markets for natural gas, gold, copper, and US power.",
+    "key_themes": [
+      "Oil price outlook",
+      "Refined product normalization",
+      "Geopolitics and AI impact on commodities"
+    ],
+    "market_signals": [
+      "Oil price risks may skew to the upside going into 2027 after US midterm elections",
+      "Refined oil products may normalize at a higher level due to pressure on refinery capacity"
+    ],
+    "framework_insights": [],
+    "market_relevance": "The upside bias in oil prices and higher refined product levels suggest potential upside for energy traders and investors in related sectors, while geopolitical and AI factors add layers of risk and opportunity across commodities."
+  },
+  {
     "id": "84963202cc313f61a927a51200fdcf82",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
@@ -100,6 +198,102 @@
       "Higher borrowing costs can act as a drag on AI company valuations"
     ],
     "market_relevance": "Investors should monitor bond diversification trends and cash allocation, assess AI company exposure to rising borrowing costs, and consider U.S. deficit levels as a bond risk factor."
+  },
+  {
+    "id": "14e509bfa06eab66ba7169d5b57b5875",
+    "source_id": "credit_edge",
+    "source_name": "The Credit Edge",
+    "source_org": "Bloomberg Intelligence",
+    "source_color": "#f97316",
+    "title": "AI Bond Boom May Hit a Peak in 2027, Morgan Stanley’s Shah Says",
+    "description": "<p>Debt issuance to support AI investment is expected to hit another record next year, though the pace may slow after that, according to Morgan Stanley. &ldquo;I do think that 2027 may be very close to a peak in this cycle of investment,&rdquo; Anish Shah, the bank&rsquo;s global head of debt capital markets, tells Bloomberg News&rsquo; James Crombie and Bloomberg Intelligence&rsquo;s Barbara Chapman in the latest Credit Edge podcast. &ldquo;There&rsquo;s a lot more of it to come, but I don&rsquo;t see markets growing at the same pace as we get to 2028 and beyond,&rdquo; Shah said, referring to borrowing for AI. They also discuss credit market risks, the outlook for more leveraged buyouts and fallout from the US midterm elections.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-17",
+    "week": "2026-W51",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/82db5db4-44d5-4921-bc74-b5230124cbe7/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/82db5db4-44d5-4921-bc74-b5230124cbe7/transcript?format=TextWithTimestamps&t=1797529831",
+    "episode_url": "https://omny.fm/shows/the-credit-edge-by-bloomberg-intelligence/ai-bond-boom-may-hit-a-peak-in-2027-morgan-stanley-s-shah-says",
+    "type": "podcast",
+    "duration_secs": 2886,
+    "transcript_length": 47201,
+    "speaker": "Anish Shah — Global Head of Debt Capital Markets, Morgan Stanley",
+    "one_line_summary": "AI financing is set to peak in 2027 with hyperscaler issuances north of $400 billion, while overall investment‑grade debt in the U.S. is expected to rise 8‑10% to $2.25 trillion.",
+    "summary": "Anish Shah outlines the current credit market as a tri‑segment model: traditional flow (refinancing), event (M&A and LBOs), and the emerging AI financing wave. He notes that refinancing activity is muted due to high rates, while event‑driven deals—especially large, tech‑led acquisitions—remain robust. AI financing has matured from a 2025 burst of hyperscaler debt to a structured, multi‑currency, and responsibly‑leveraged market, with chip financing alone reaching $140‑$150 billion recently. The U.S. investment‑grade market is projected to hit $2.25 trillion this year, up 8‑10% from $2.1 trillion, and AI issuances are expected to drive a record $400 billion in 2027.\n\nKey data points include the 2013 Verizon deal at just shy of $50 billion, representing 5% of the $1 trillion annual market, and the doubling of volumes since then. Shah emphasizes the importance of investor capacity, structured offerings, and maintaining credit ratings, especially in utilities and data‑center sectors.\n\nThe conversation highlights a shift toward convergence across credit segments, the need for disciplined leverage, and the growing role of hybrid and long‑dated bonds in financing AI infrastructure.",
+    "key_themes": [
+      "AI financing boom",
+      "Credit market segmentation",
+      "Leverage discipline"
+    ],
+    "market_signals": [
+      "AI issuance forecast north of $400 billion in 2027",
+      "U.S. investment‑grade debt projected $2.25 trillion, up 8‑10%",
+      "Chip financing announced $140‑$150 billion recently",
+      "2013 Verizon deal was just shy of $50 billion, 5% of market",
+      "Volumes now more than double 2013 levels"
+    ],
+    "framework_insights": [
+      "Segment credit markets into flow, event, and AI to assess activity drivers",
+      "Convergence across investment‑grade, leveraged, and structured products enables flexible underwriting",
+      "Investor capacity and timing are critical; underwriters must gauge pipeline before launch",
+      "Maintaining credit ratings limits leverage expansion, especially in M&A",
+      "Diversification across currencies and hybrid instruments supports risk‑adjusted returns"
+    ],
+    "market_relevance": "Investors should monitor AI‑driven debt issuance as it will dominate the 2027 credit cycle, while disciplined leverage and structured offerings will shape risk‑return profiles across sectors."
+  },
+  {
+    "id": "1d9758fb314b7b4dbad607bb9b6b2d1e",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Community TeamWorks: 30 Years of Giving Back",
+    "description": "Since 1997, Community TeamWorks has become central to the Goldman Sachs experience, with thousands of employees volunteering each year to support nonprofit organizations worldwide. Take a look back at three decades of Community TeamWorks and learn more about our flagship global volunteering initiative.",
+    "published": "2026-12-17",
+    "week": "2026-W51",
+    "video_id": "WwOdJXTHNMQ",
+    "episode_url": "https://www.youtube.com/watch?v=WwOdJXTHNMQ",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 303,
+    "speaker": "",
+    "one_line_summary": "Community TeamWorks has been a core part of Goldman Sachs since 1997, engaging thousands of employees in global volunteering.",
+    "summary": "Since 1997, Community TeamWorks has become central to the Goldman Sachs experience, with thousands of employees volunteering each year to support nonprofit organizations worldwide. The program has celebrated three decades of community engagement and highlights its flagship global volunteering initiative.",
+    "key_themes": [
+      "Corporate volunteering",
+      "Long-term community engagement",
+      "Employee participation"
+    ],
+    "market_signals": [],
+    "framework_insights": [],
+    "market_relevance": "The longevity and scale of Community TeamWorks demonstrate Goldman Sachs’ sustained commitment to corporate social responsibility, which can influence stakeholder perception and long-term brand value."
+  },
+  {
+    "id": "1b44af7d80d3a61ff4a4ecdec0f31e49",
+    "source_id": "goldman_sachs",
+    "source_name": "Goldman Sachs",
+    "source_org": "Goldman Sachs",
+    "source_color": "#3b82f6",
+    "title": "Sal Khan on the Evolution of Learning in the AI Age",
+    "description": "Education has long been constrained by geography, cost, and unequal access to one-on-one teaching support. In a Talks at GS session, Sal Khan, founder and CEO of the nonprofit Khan Academy, explains to Greg Shell of Goldman Sachs Asset Management how AI, combined with skilled teachers and evidence-based personalized learning, skilled teaching, and AI can broaden access to high-quality education to billions of people.\n\nThis episode was recorded on October 19, 2026.\n\nThe opinions and views expressed herein are as of the date of publication, subject to change without notice, and may not necessarily reflect the institutional views of Goldman Sachs or its affiliates. The material provided is intended for informational purposes only, and does not constitute investment, legal, or tax advice, a recommendation from any Goldman Sachs entity to take any particular action or be used as a basis for any other investment decision, or an offer or solicitation to purchase or sell any securities or financial products. Any forward-looking statements, case studies, computations or examples set forth herein are for illustrative purposes only. Past performance is not indicative of future results. Neither Goldman Sachs nor any of its affiliates make any representations or warranties, express or implied, as to the accuracy or completeness of the statements or information contained herein and disclaim any liability whatsoever for reliance on such information for any purpose. Each name of a third-party organization mentioned is the property of the company to which it relates, is used here strictly for informational and identification purposes only and is not used to imply any sponsorship, affiliation, endorsement, ownership or license rights between any such company and Goldman Sachs. This material should not be copied, distributed, published, or reproduced in whole or in part or disclosed by any recipient to any other person without the express written consent of Goldman Sachs.\n\nA transcript is provided for convenience and may differ from the original video or audio content. Goldman Sachs is not responsible for any errors in the transcript.\n\n©2026 Goldman Sachs. All rights reserved.",
+    "published": "2026-12-17",
+    "week": "2026-W51",
+    "video_id": "OVu4n60uXUY",
+    "episode_url": "https://www.youtube.com/watch?v=OVu4n60uXUY",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 2196,
+    "speaker": "Sal Khan — Founder and CEO, Khan Academy",
+    "one_line_summary": "AI combined with skilled teachers can broaden access to high-quality education to billions of people.",
+    "summary": "Sal Khan discusses how AI, when paired with skilled teachers and evidence-based personalized learning, can broaden access to high-quality education to billions of people. He explains that education has long been constrained by geography, cost, and unequal access to one-on-one teaching support, and that AI can help overcome these barriers. The conversation highlights the potential of AI to support personalized learning and improve educational outcomes on a global scale.",
+    "key_themes": [
+      "AI in education",
+      "Personalized learning",
+      "Access to education"
+    ],
+    "market_signals": [],
+    "framework_insights": [
+      "AI combined with skilled teachers can broaden access to high-quality education to billions of people"
+    ],
+    "market_relevance": "The discussion underscores the transformative potential of AI in education, which could influence future investment in edtech and impact labor markets by expanding skill development opportunities."
   },
   {
     "id": "d8bd06fbd4018a213b03de3b3e812583",
