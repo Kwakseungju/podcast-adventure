@@ -1,5 +1,78 @@
 [
   {
+    "id": "7eb149960e64e3a7cae9c7a5c02bc90f",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+    "description": "<p>We've been wanting to speak with Adam Tooze about The Wages of Destruction &mdash; which celebrated its 20th anniversary earlier this year &mdash; for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation &mdash; recorded at our NYC live show at City Winery &mdash; Tooze explains to us how he wrote his canonical book on the Nazi economy and how his thinking on it has changed in the two decades since its publication. We also talk about how different technologies &mdash; from search engines to social media to LLMs &mdash; have influenced the way he writes his books, his favorite World War II-era tank, and how AI is changing what it means to be a professor.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-11-27/ai-boom-hands-lifeline-to-german-industry-rocked-by-car-slump?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">AI Boom Hands Lifeline to German Industry Rocked by Car Slump</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-18/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter</a></p> <p>Only <a href=\"http://Bloomberg.com\">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-21",
+    "week": "2026-W52",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/15fec185-7b02-4d40-8df1-b524013b0c88/transcript?format=TextWithTimestamps&t=1797621503",
+    "episode_url": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+    "type": "podcast",
+    "duration_secs": 2303,
+    "transcript_length": 40062,
+    "speaker": "Adam Tooze — Columbia professor, author of Wages of Destruction",
+    "one_line_summary": "Adam Tooze explains how his 330,000‑word book uses a three‑dimensional lens to reveal the Nazi economy’s trilemma of sovereignty, guns, and butter.",
+    "summary": "In a live New York episode celebrating the 20th anniversary of Wages of Destruction, Adam Tooze discusses the book’s massive scope—about 330,000 words—and its unique structure that blends linear chronology, economic analysis, and ideological refracting. He explains the title’s origin, linking “wages” to the political bargain of the Nazi regime and “destruction” to the trilemma of sovereignty, guns, and butter. Tooze also recounts his archival process, noting the use of German‑captured material in UK libraries and the focus on raw material data such as steel, which he argues is under‑represented in traditional Nazi biographies. The conversation touches on the book’s cult following, the generational appeal of Nazi history, and the broader methodological lesson of combining economic data with ideological context.\n\nKey points include the book’s three‑dimensional approach, the importance of archival research, the trilemma framework, and the cultural resonance of Nazi economic history.\n\nThe discussion is largely historical and methodological, with no direct market data or actionable trading signals.\n",
+    "key_themes": [
+      "Three‑dimensional historical analysis",
+      "Nazi economic trilemma",
+      "Archival research methodology"
+    ],
+    "market_signals": [],
+    "framework_insights": [
+      "Three‑dimensional lens: combine chronology, economics, and ideology to understand complex systems",
+      "Trilemma framework: sovereignty, guns, butter as a structural constraint in policy decisions",
+      "Archival research as a source of unexpected data that can reshape narratives",
+      "Cultural resonance: generational appeal can amplify a work’s influence",
+      "Methodological humility: acknowledging the limits of archival evidence and the need for interdisciplinary synthesis"
+    ],
+    "market_relevance": "While the transcript offers no direct market data, the emphasis on a trilemma framework and the integration of economic and ideological analysis can inform investors’ understanding of how political constraints shape economic outcomes in contemporary crises."
+  },
+  {
+    "id": "b513d94862e624e34a76fdd69dd615e3",
+    "source_id": "capital_allocators",
+    "source_name": "Capital Allocators",
+    "source_org": "Ted Seides",
+    "source_color": "#f43f5e",
+    "title": "Ted Seides: Year in Review 2026 — Private Equity, AI and Index Concentration",
+    "description": "In the annual Year in Review, Ted Seides and Hank look back on the investment trends of 2026 and highlights from this year’s Capital Allocators Summits and the podcast. It also kicks off the countdown of the most popular Capital Allocators episodes of 2026.\n\nTed revisits the pieces he wrote this year with the benefit of hindsight. Private equity distributions in 2026 were among the highest on record in dollars and still far below historical levels as a percentage of capital, because the money that went in has far outpaced the money coming out. Ted explains why strategic buyers can’t close that gap, what a growing set of zombie firms means for LPs, and why index concentration is now a global story rather than just a US one.\n\nOn AI, Ted shares how investment offices are using it today, the two-bucket framework from André Perold, his takeaways from TomorrowX, and Paul Enright’s view that understanding the multiple may matter as much as forecasting earnings. Hank and Ted also cover the mood at the Capital Allocators summits, what GPs and LPs still misunderstand about each other, developing junior talent when AI can do the junior work, the podcast’s tenth year, Capital Allocators University, listener questions, and Ted’s biggest lesson of the year.\n\n0:00 Can private markets normalize?\n1:55 Strategic exits and the liquidity math\n2:48 Zombie firms and what they mean for LPs\n4:28 Secondaries as portfolio management\n5:17 When the benchmark becomes a bet\n7:04 AI and the allocator dilemma\n8:38 Two buckets for AI\n10:48 Takeaways from TomorrowX\n11:37 Earnings vs. the multiple\n13:11 The headlines a year from now\n14:41 Inside the Capital Allocators summits\n16:21 What allocators wish managers shared\n17:17 Developing talent in the age of AI\n18:44 The summit flywheel\n20:13 Favorite conversations of 2026\n21:43 The podcast at 10 years\n22:30 How Ted spends his time\n24:00 Capital Allocators University\n26:18 Listener questions\n29:30 Macro beyond the AI headlines\n30:29 The biggest lesson of 2026\n31:40 What Ted is curious about for 2027\n\nAlphaSense free trial for Capital Allocators listeners: https://www.alpha-sense.com/capital/\nLearn more about Juniper Square: https://www.junipersquare.com/\n\nSubscribe to the mailing list: https://capitalallocators.com/\nAccess Transcript with Premium Membership: https://capitalallocators.com/signup/\nSubscribe on Apple Podcast: https://podcasts.apple.com/us/podcast/capital-allocators-inside-the-institutional/id1223764016\nFollow Ted on Twitter: https://twitter.com/tseides\nFollow Ted on LinkedIn: https://www.linkedin.com/in/tedseides/\n\nEditing and post-production work for this episode was provided by The Podcast Consultant (https://thepodcastconsultant.com)\n\n#CapitalAllocators #PrivateEquity #InstitutionalInvesting #AIInvesting #AssetAllocation",
+    "published": "2026-12-21",
+    "week": "2026-W52",
+    "video_id": "m1SyD98Qhmw",
+    "episode_url": "https://www.youtube.com/watch?v=m1SyD98Qhmw",
+    "type": "youtube",
+    "duration_secs": null,
+    "transcript_length": 2800,
+    "speaker": "Ted Seides",
+    "one_line_summary": "Private‑equity cash flow remains high but lagging in returns, while AI reshapes allocation and index concentration becomes a global concern.",
+    "summary": "Ted Seides reviews 2026, noting that private‑equity distributions were \"among the highest on record in dollars\" yet \"still far below historical levels as a percentage of capital\" because the capital inflow has far outpaced the outflow. He explains why strategic buyers cannot close that gap, the rise of zombie firms and their implications for LPs, and how index concentration is now a global story. On AI, Seides discusses how investment offices are using it today, the two‑bucket framework from André Perold, and Paul Enright’s view that \"understanding the multiple may matter as much as forecasting earnings.\" He also covers the mood at the Capital Allocators summits, GP‑LP misunderstandings, developing junior talent when AI can do the junior work, and the podcast’s tenth year.",
+    "key_themes": [
+      "Private‑equity cash flow dynamics",
+      "Zombie firms and LP risk",
+      "AI in allocation and talent"
+    ],
+    "market_signals": [
+      "Private‑equity distributions in 2026 were among the highest on record in dollars",
+      "Private‑equity distributions still far below historical levels as a percentage of capital",
+      "Money that went in has far outpaced the money coming out",
+      "Index concentration is now a global story rather than just a US one",
+      "Understanding the multiple may matter as much as forecasting earnings"
+    ],
+    "framework_insights": [
+      "Two‑bucket framework for AI from André Perold",
+      "Strategic buyers cannot close the cash‑flow gap in private equity",
+      "Zombie firms create a persistent drag on LP returns",
+      "Index concentration is a global structural shift",
+      "GPs and LPs still misunderstand each other about expectations"
+    ],
+    "market_relevance": "The combination of high PE outflows and AI‑driven allocation changes signals a shift in liquidity and valuation dynamics that investors must monitor closely."
+  },
+  {
     "id": "18a326c346b3f34395483d62ec8dd237",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
