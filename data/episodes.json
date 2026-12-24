@@ -1,5 +1,45 @@
 [
   {
+    "id": "2ecdd9ab3cb4bc337b2833ae761492db",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "How Pablo Torre Transformed Sports Media",
+    "description": "<p>In the last three years, Pablo Torre's video podcast <em>Pablo Torre Finds Out</em> has done a lot to change the way sports journalism is done. His best-known story, which garnered him a Pulitzer Prize, is a multi-part series looking into financial malfeasance committed by the NBA's Los Angeles Clippers, but what's really unique about his podcast is how fun he makes the process of investigative reporting, turning each scoop into an event. Today's episode &mdash; recorded live at City Winery in New York &mdash; is a conversation with Pablo about making a new business with investigative journalism at its center. We also talk about how unboxing videos inspired the creation of <em>PTFO</em>, what it means to invest in an investigation, and how his journalism led him to become an expert in private credit and insurance.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-23/apollo-nears-deal-to-become-chelsea-fc-s-main-lender?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Apollo Nears Deal to Become Chelsea FC&rsquo;s Main Lender</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-22/maradona-s-doctor-found-guilty-on-homicide-charge-judge-rules?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Maradona&rsquo;s Doctor Found Guilty on Homicide Charge, Judge Rules</a></p> <p>Only <a href=\"http://bloomberg.com/\">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-24",
+    "week": "2026-W52",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/24bffb37-1230-4bf7-b34b-b529013285e3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/24bffb37-1230-4bf7-b34b-b529013285e3/transcript?format=TextWithTimestamps&t=1798051196",
+    "episode_url": "https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media",
+    "type": "podcast",
+    "duration_secs": 1749,
+    "transcript_length": 27106,
+    "speaker": "Pablo Torre — Host of Pablo Torre Finds Out, financial journalist",
+    "one_line_summary": "Pablo Torre exposes how intertwined insurance, private credit, and sports ownership can create opaque, potentially self‑dealing deals that may attract federal scrutiny.",
+    "summary": "The episode focuses on the convergence of life insurance companies, private credit, and sports franchise ownership, using the Los Angeles Dodgers purchase as a case study. Torre highlights that the Dodgers were bought for a record $2 billion, financed in part by borrowing against a record $8.35 billion local television rights deal with Sportsnet LA, a transaction that may have involved undisclosed affiliated lending. He also discusses the broader role of insurers in private equity and credit, citing examples such as Apollo’s Athene and Ares’ affiliated insurer, and notes federal government involvement, including the seizure of Mark Walter’s laptop. The conversation touches on salary cap enforcement in the NBA, the cultural importance of fair play, and the investigative process Torre uses to uncover hidden financial flows.\n\nKey themes include the opacity of insurance‑backed financing in sports, the regulatory risks of affiliated transactions, and the use of investigative journalism as a tool for uncovering market mispricing and enforcement gaps.\n\nThe discussion underscores how sports media can illuminate broader financial structures that may be overlooked by traditional market analysis, offering investors a new lens on risk and opportunity.\n",
+    "key_themes": [
+      "Insurance‑backed sports financing",
+      "Affiliated transaction risk",
+      "Salary cap enforcement"
+    ],
+    "market_signals": [
+      "Los Angeles Dodgers purchased for a record $2 billion",
+      "Record $8.35 billion local television rights deal with Sportsnet LA",
+      "Federal government seized Mark Walter’s laptop on a private jet",
+      "Apollo’s Athene and Ares’ affiliated insurer illustrate private credit linkages",
+      "Clippers placed on probation with increased scrutiny akin to SEC oversight"
+    ],
+    "framework_insights": [
+      "Insurance companies can act as asset managers, enabling large-scale leveraged deals when disclosures are opaque",
+      "Affiliated transactions can create circular financing that masks true ownership and risk exposure",
+      "Salary caps serve as a regulatory mechanism to level competitive play and prevent wealth concentration",
+      "Investigative journalism parallels investment due diligence: gathering documents, whistleblower testimony, and compliance records to assess risk",
+      "The use of voice‑modulated interviews and whistleblower sources illustrates the importance of protecting sources in high‑stakes investigations"
+    ],
+    "market_relevance": "These signals reveal that sports franchise deals may be financed through complex, potentially undisclosed insurance‑backed structures, raising regulatory and credit risk that investors should monitor closely."
+  },
+  {
     "id": "d9b42aff686b59b312696787543ef95e",
     "source_id": "in_good_company",
     "source_name": "In Good Company",
@@ -26,6 +66,82 @@
     "market_signals": [],
     "framework_insights": [],
     "market_relevance": "The conversation highlights potential systemic risks from unregulated AI and offers a historical lens for evaluating technology investments, which is pertinent for portfolio risk management today."
+  },
+  {
+    "id": "4bea7910e003c81792973629d9b5e2c9",
+    "source_id": "credit_edge",
+    "source_name": "The Credit Edge",
+    "source_org": "Bloomberg Intelligence",
+    "source_color": "#f97316",
+    "title": "Oaktree Gets Ready for the Biggest Debt Wall It’s Ever Seen",
+    "description": "<p>Risky borrowers face a reckoning as $1.7 trillion of debt comes due over the next three years and interest rates stay high, according to Oaktree Capital Management. &ldquo;It&rsquo;s the biggest number that we at Oaktree have seen in our firm&rsquo;s lifetime,&rdquo; Jared Parker, co-head of the 31&mdash;year-old company&rsquo;s opportunistic credit strategy, tells Bloomberg News&rsquo; James Crombie and Bloomberg Intelligence&rsquo;s Negisa Balluku in the latest Credit Edge podcast. &ldquo;We are going to see an uptick in defaults, I think we are going to see more bankruptcies,&rdquo; Parker says. They also discuss recession risks, competition for capital with the AI boom and why more corporate bonds and loans keep seeing sudden, dramatic price falls.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-23",
+    "week": "2026-W52",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/b96ce9b7-ffe5-4682-aa2f-b52801505ab6/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b96ce9b7-ffe5-4682-aa2f-b52801505ab6/transcript?format=TextWithTimestamps&t=1797971410",
+    "episode_url": "https://omny.fm/shows/the-credit-edge-by-bloomberg-intelligence/oaktree-gets-ready-for-the-biggest-debt-wall-it-s-ever-seen",
+    "type": "podcast",
+    "duration_secs": 2996,
+    "transcript_length": 49985,
+    "speaker": "Jared Parker — managing director and co-head of North America for Oak Tree's Global Opportunity Strategy",
+    "one_line_summary": "The 2027 debt maturity wall of $1.7 trillion, largely in lower‑rated direct lending and high‑yield debt, will likely trigger a wave of defaults, bankruptcies, and opportunistic credit deals, while AI‑driven supply could add $550 billion of new issues.",
+    "summary": "Jared Parker explains that the 2027‑2029 debt maturity wall, amounting to $1.7 trillion, is the largest Oaktree has seen and is largely in speculative‑grade debt. He notes that about 70 % of that is effectively rated B‑minus or lower, with triple‑C spreads near the 90th‑99th percentile, making refinance difficult. Parker warns of an uptick in defaults, bankruptcies, and the need for rescue financings, while also highlighting AI build‑out as a new supply shock that could add $550 billion of new debt by 2027. He contrasts the current environment with past cycles, emphasizing that the move in rates is the primary driver of opportunity, and that opportunistic lenders can target discount bonds, loans, and structured capital solutions.\n\nKey themes include the unprecedented size of the maturity wall, the concentration of risk in lower‑rated debt, the role of AI as a new supply driver, the potential for a distress cycle versus a steady stream of failures, and the competitive advantage of flexible, multi‑lane investment strategies.\n\nParker also notes that spreads for triple‑C high‑yield debt are close to $1,400 and for loans near $2,300, roughly double single‑B spreads, underscoring a bifurcation in the market. He stresses that while the market has not yet seen a recession, AI could contribute 25‑40 % of GDP growth, and a pullback could trigger consumer risk and a potential recession, possibly leading to rate cuts.",
+    "key_themes": [
+      "Debt maturity wall",
+      "Speculative‑grade risk",
+      "AI supply shock"
+    ],
+    "market_signals": [
+      "$1.7 trillion of debt maturing in 2027‑2029",
+      "~70 % of that is effectively rated B‑minus or lower",
+      "Triple‑C high‑yield spreads near 90th‑99th percentile",
+      "High‑yield spread close to $1,400; loan spread close to $2,300",
+      "AI build‑out could add $550 billion of new debt by 2027"
+    ],
+    "framework_insights": [
+      "Maturity wall aligns with 2020‑2022 LBO issuance and rate hikes",
+      "Speculative‑grade debt is the ‘have‑not’ segment that cannot refinance",
+      "AI is a new supply shock that can create opportunistic credit opportunities",
+      "Rate moves are the primary driver of credit cycles, not sector shocks",
+      "Flexibility to operate in both public and private credit lanes is a competitive advantage"
+    ],
+    "market_relevance": "Investors should monitor the 2027 debt maturity wall and the concentration of speculative‑grade debt, as these factors signal rising default risk and a fertile environment for opportunistic credit strategies."
+  },
+  {
+    "id": "042c76affa83637a12b46698166844b0",
+    "source_id": "masters_in_business",
+    "source_name": "Masters in Business",
+    "source_org": "Bloomberg",
+    "source_color": "#eab308",
+    "title": "At The Money: How Rational Are Markets Really?",
+    "description": "<p>Are markets rational? Do they actually reflect all known information in prices? What do prices <em>really</em> tell us?</p> <p>Justin Fox is the former head of the Harvard Business Review Group and is a Bloomberg columnist. His book &ldquo;The Myth of the Rational Market,&rdquo; originally published in 2009, has just been fully updated and revised.</p> <p>Each week, &ldquo;At the Money&rdquo; discusses an important topic in money management. From portfolio construction to taxes and cutting down on fees, join Barry Ritholtz to learn the best ways to put your money to work.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-23",
+    "week": "2026-W52",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b4fcd1df-5e54-431a-a8a4-b52901583306/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b4fcd1df-5e54-431a-a8a4-b52901583306/transcript?format=TextWithTimestamps&t=1798059797",
+    "episode_url": "https://omny.fm/shows/masters-in-business/at-the-money-how-rational-are-markets-really",
+    "type": "podcast",
+    "duration_secs": 1117,
+    "transcript_length": 16565,
+    "speaker": "Justin Fox — former head of the Harvard Business Review and Bloomberg columnist",
+    "one_line_summary": "Markets are largely efficient, but the myth of perfect rationality is false and exploiting inefficiencies remains extremely difficult.",
+    "summary": "The episode explores the enduring debate over market rationality, tracing the evolution from early studies of newsletter forecasters to the formalization of the Efficient Market Hypothesis by Fama and the counter‑arguments of Shiller. Fox argues that while markets process information rapidly and incorporate both public and non‑public data, they do not always reflect true economic value, as evidenced by the 57% collapse of U.S. equity markets during the 2008 financial crisis and the persistent over‑valuation of stocks and housing that led to lower future returns. He emphasizes that the rational‑market framework is probabilistic, not deterministic, and that investors should focus on disciplined, long‑term strategies rather than attempting to time market swings or chase short‑term gains.",
+    "key_themes": [
+      "Market Efficiency vs. Irrationality",
+      "Empirical Tests of the Efficient Market Hypothesis",
+      "Investor Behavior and Risk Management"
+    ],
+    "market_signals": [
+      "U.S. equity markets collapsed 57% or so during the 2008 financial crisis"
+    ],
+    "framework_insights": [
+      "Markets process information rapidly and accurately, but that does not guarantee prices reflect true economic value",
+      "The Efficient Market Hypothesis is a hypothesis, not a proven law, and its tests have evolved over time",
+      "High valuation relative to fundamentals predicts lower future returns, but timing the market remains difficult",
+      "Margin and debt amplify price swings, making financial crises more severe than equity crashes",
+      "A disciplined, long‑term investment plan that tolerates volatility is the rational response to uncertain price movements"
+    ],
+    "market_relevance": "Understanding that markets are efficient yet imperfect helps investors avoid overconfidence in timing strategies and focus on robust, long‑term positioning."
   },
   {
     "id": "9ecee0d02528ab4b8fe5009b8086884c",
