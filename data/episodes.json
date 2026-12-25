@@ -1,5 +1,117 @@
 [
   {
+    "id": "161a222159213616aa3bf99a695d2cd1",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "Danny Meyer on What It Takes to Scale a Restaurant",
+    "description": "<p>Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he's had his fair share of successes &mdash; like Shake Shack &mdash; and some failures; namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs of his career in hospitality in his new book, <em>What Could Possibly Go Right?: The Essential Journey to Scale an Enduring Culture.</em>&nbsp;On this episode, we talk to him about what it takes to survive and thrive as a restaurant owner in New York City. We also discuss the Great Recession's effect on NYC dining, how he sources ingredients for Shake Shack's international locations, and the interview questions he asks potential hires at his restaurants.</p> <p>Only <a href=\"http://bloomberg.com/\">Bloomberg </a>subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-25",
+    "week": "2026-W52",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/5c702634-45d9-4e62-8f47-b52a014fe2e4/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5c702634-45d9-4e62-8f47-b52a014fe2e4/transcript?format=TextWithTimestamps&t=1798144077",
+    "episode_url": "https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant",
+    "type": "podcast",
+    "duration_secs": 3246,
+    "transcript_length": 51481,
+    "speaker": "Danny Meyer — Founder, Union Square Hospitality Group and Shake Shack",
+    "one_line_summary": "Danny Meyer argues that relentless optimism and a focus on “what could go right” drive restaurant success, even amid failures and economic downturns.",
+    "summary": "Danny Meyer discusses the paradox of restaurant failure rates versus the persistent allure of opening new eateries, citing his own experience of opening 13 restaurants without closing any until Tabla shut down during the Great Recession after two consecutive years of losing \"half a million dollars a year.\" He explains that the decision to close Tabla was driven by a clear loss of profitability and a desire to close \"with distinction,\" turning a failure into a learning opportunity. Meyer also highlights the value of legacy data from closed restaurants, noting that AI companies are willing to pay for spreadsheets and customer records, potentially generating \"several millions of dollars.\" He traces Shake Shack’s evolution from a 2001 hot‑dog cart to a global brand, noting key milestones such as the first second location in 2009, the first international expansion to Miami Beach, and a 20‑unit deal in Kuwait when only three units existed. The conversation touches on cultural shifts in dining, the role of social media in restaurant discovery, and the importance of optimism in business and investing.\n\nKey themes include the tension between failure and optimism, the strategic use of data post‑closure, the growth trajectory of Shake Shack as a case study of fine‑casual dining, and the influence of social media and cultural trends on restaurant economics.",
+    "key_themes": [
+      "Optimism and Failure Management",
+      "Data Monetization from Closed Restaurants",
+      "Fine‑Casual Growth Model"
+    ],
+    "market_signals": [
+      "\"half a million dollars a year\" loss at Tabla",
+      "Table closed \"at the height of the Great Recession\" after two consecutive years of loss",
+      "Shake Shack opened its second location in 2009, five years after the first",
+      "Shake Shack had \"three Shake Shacks\" before a 20‑unit deal in Kuwait",
+      "AI companies are \"paying\" for old spreadsheets and customer data from closed restaurants"
+    ],
+    "framework_insights": [
+      "Ask \"what could go right\" as a decision‑making mantra",
+      "Close a failing business with distinction to preserve brand and learn",
+      "Leverage legacy data as a monetizable asset post‑closure",
+      "Position a brand in the fine‑casual niche to capture recession‑resilient demand",
+      "Use social media and influencer culture to drive restaurant discovery"
+    ],
+    "market_relevance": "The insights underscore how optimism, data monetization, and niche positioning can create resilience in volatile sectors, offering investors a framework for evaluating businesses that balance growth with strategic exits."
+  },
+  {
+    "id": "ba5078dc7d9370c11acc39b8d08bc876",
+    "source_id": "masters_in_business",
+    "source_name": "Masters in Business",
+    "source_org": "Bloomberg",
+    "source_color": "#eab308",
+    "title": "Compounding and the Long Game: Masters in Business with Charles Ellis",
+    "description": "<p>Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-25",
+    "week": "2026-W52",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b7bd211d-738b-4bbd-8c4c-b52a010270bb/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b7bd211d-738b-4bbd-8c4c-b52a010270bb/transcript?format=TextWithTimestamps&t=1798127670",
+    "episode_url": "https://omny.fm/shows/masters-in-business/compounding-and-the-long-game-masters-in-business-with-charles-ellis",
+    "type": "podcast",
+    "duration_secs": 3707,
+    "transcript_length": 55354,
+    "speaker": "Charlie Ellis — former Yale Endowment Chairman, Vanguard Board Member, Founder of Greenwich Associates",
+    "one_line_summary": "Active managers rarely beat index; performance chasing and hindsight bias drive institutional decisions.",
+    "summary": "Charlie Ellis discusses the evolution of performance measurement and the pitfalls of active management. He notes that in the 1960s, fees were around 1% and incremental returns were about 2%, making the cost of active management comparable to index costs of five basis points. Ellis highlights that roughly 90% of actively managed mutual funds fall short of their benchmarks over 20 years, and that institutional decision‑making often relies on short‑term data and hindsight bias. He also emphasizes the role of luck versus skill, noting that many managers believe they can outperform but the market’s competitive parity erodes any advantage. Ellis’s insights underscore the importance of long‑term, passive investing and the behavioral traps that lead investors to chase performance.\n\nKey themes include the historical context of fee structures, the prevalence of performance chasing, the behavioral biases that influence institutional choices, the distinction between luck and skill, and the enduring dominance of active management despite its underperformance.\n",
+    "key_themes": [
+      "Performance Measurement & Fees",
+      "Behavioral Biases in Institutional Investing",
+      "Luck vs Skill in Active Management"
+    ],
+    "market_signals": [
+      "1% fee versus 5 basis points index cost",
+      "2% incremental return for active managers",
+      "Over a million copies sold of \"Winning the Loser's Game\"",
+      "Roughly 90% of actively managed mutual funds fall short of their benchmark over 20 years",
+      "Active management remains the dominant fee‑based approach despite underperformance"
+    ],
+    "framework_insights": [
+      "Performance chasing leads to short‑term data focus and hindsight bias",
+      "Luck is often mistaken for skill; active managers rarely beat the market",
+      "Behavioral optimism causes overconfidence in investment decisions",
+      "Decision‑making processes are flawed when based on limited sample periods",
+      "Passive investing offers a cost advantage and reduces exposure to performance chasing"
+    ],
+    "market_relevance": "These insights highlight why investors should scrutinize active fees and consider passive strategies, especially as institutional investors continue to chase short‑term performance gains that rarely translate into long‑term outperformance."
+  },
+  {
+    "id": "73b09a1685c56de815bee194d2924681",
+    "source_id": "in_good_company",
+    "source_name": "In Good Company",
+    "source_org": "Norges Bank Investment Management",
+    "source_color": "#14b8a6",
+    "title": "Henry Kravis: Building KKR, Lessons from Failed Deals and What Keeps Him Humble",
+    "description": "<p>Fifty years ago, Henry Kravis left Bear Stearns with two partners, $120,000 and an idea that would reshape global finance. Now co-founder and co-executive chair of KKR, he sits down with Nicolai Tangen to reflect on the rise of private equity and his own journey. They discuss the deals he wishes he hadn't done, why every employee should think like an owner, the pull of short-term markets, and what AI means for the economy. Henry also shares his belief in curiosity, humility, and never saying &quot;I wish I had.&quot; Today, KKR manages around $800 billion. Tune in for an insightful conversation!</p><p>In Good Company is hosted by Nicolai Tangen, CEO of Norges Bank Investment Management. New episodes every Wednesday, and don't miss our weekly wrap-up on Friday’s.</p><p>The production team for this episode includes Isabelle Karlsson, Olav Vhile and PLAN-B's Niklas Figenschau Johansen. Background research was conducted by Emily Nathan.</p><p><br /></p><ul><li>Watch the episode on YouTube: <u><a href=\"https://www.youtube.com/@norgesbankinvestmentmanagement/videos\" rel=\"noopener noreferrer\" target=\"_blank\">Norges Bank Investment Management - YouTube</a></u></li><li>Want to learn more about the fund? <u><a href=\"https://www.nbim.no/en/\" rel=\"noopener noreferrer\" target=\"_blank\">The fund | Norges Bank Investment Management (nbim.no)</a></u></li><li>Follow Nicolai Tangen on LinkedIn: <u><a href=\"https://www.linkedin.com/in/nicolai-tangen/\" rel=\"noopener noreferrer\" target=\"_blank\">Nicolai Tangen | LinkedIn</a></u></li><li>Follow NBIM on LinkedIn: <u><a href=\"https://www.linkedin.com/company/12557/admin/feed/posts/\" rel=\"noopener noreferrer\" target=\"_blank\">Norges Bank Investment Management: Administrator for bedriftsside | LinkedIn</a></u></li><li>Follow NBIM on Instagram: <u><a href=\"https://www.instagram.com/explore/locations/1688331664768381/norges-bank-investment-management/\" rel=\"noopener noreferrer\" target=\"_blank\">Explore Norges Bank Investment Management on Instagram</a></u></li></ul><hr /><p style=\"color: grey; font-size: 0.75em;\"> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener noreferrer\" style=\"color: grey;\" target=\"_blank\">acast.com/privacy</a> for more information.</p>",
+    "published": "2026-12-25",
+    "week": "2026-W52",
+    "audio_url": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b2c155b8a8d60a8b9c3145b/media.mp3",
+    "transcript_url": null,
+    "episode_url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/henry-kravis-building-kkr-lessons-from-failed-deals-and-what",
+    "type": "podcast",
+    "duration_secs": 2981,
+    "transcript_length": 2239,
+    "speaker": "Henry Kravis — co-founder and co-executive chair of KKR",
+    "one_line_summary": "KKR’s co‑founder Henry Kravis reflects on his $800 billion firm, his early $120 k start, and the importance of humility and curiosity in private equity.",
+    "summary": "The episode features Henry Kravis, co‑founder and co‑executive chair of KKR, discussing the firm’s growth to managing around $800 billion and his beginnings at Bear Stearns with $120,000. Kravis shares lessons from deals he wishes he hadn’t done, stresses that every employee should think like an owner, and touches on the pull of short‑term markets and AI’s impact on the economy. He emphasizes curiosity, humility, and the mantra of never saying “I wish I had.” The host is Nicolai Tangen, CEO of Norges Bank Investment Management.",
+    "key_themes": [
+      "Private equity evolution",
+      "Owner mindset",
+      "Humility and curiosity"
+    ],
+    "market_signals": [
+      "KKR manages around $800 billion"
+    ],
+    "framework_insights": [
+      "Kravis stresses the importance of curiosity, humility, and never saying “I wish I had.”"
+    ],
+    "market_relevance": "The discussion highlights the scale of KKR’s assets and the mindset that drives long‑term value creation, offering a reminder for investors to focus on ownership thinking and humility in strategy."
+  },
+  {
     "id": "2ecdd9ab3cb4bc337b2833ae761492db",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
