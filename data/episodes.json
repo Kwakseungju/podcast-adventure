@@ -1,5 +1,45 @@
 [
   {
+    "id": "00ec3361cf03b39aca766a698ace7b78",
+    "source_id": "invest_like_the_best",
+    "source_name": "Invest Like the Best",
+    "source_org": "Colossus",
+    "source_color": "#6366f1",
+    "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+    "description": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee.\n\nHe got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been trying to fix it ever since.\n\nBy his own math, he should've started two more companies by now, but he keeps finding new ideas to get excited about at Affirm. The ones too risky or too weird for everyone else go to a dozen volunteer engineers he calls the company's Navy SEALs.\n\nMax says he only knows one trick for inspiring others to take that kind of risk, and it goes back to why PayPal loved hiring people who already planned to leave and start a company. We also get into what holds most would-be founders back, and why he thinks AI could change that.\n\nPlease enjoy my conversation with Max Levchin.\n\nFor the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠⁠.\n\n-----\n\nBecome a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠⁠ to sign up for free.\n\n-----\n\nTrusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel.\n\n-----\n\n⁠⁠⁠⁠⁠⁠Rogo⁠⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\nTimestamps:\n\n(00:02:08) The Future of Technical Talent\n\n(00:08:46) Filling the Gaps in Human Knowledge\n\n(00:13:34) A Blueprint for Essential Industries\n\n(00:18:27) AI and the Dignity of Work\n\n(00:20:11) Can Entrepreneurship Be Taught?\n\n(00:22:46) How the Founder's Job Is Changing\n\n(00:26:04) Max's Personal AI Benchmark\n\n(00:33:40) What Forged the PayPal Mafia\n\n(00:36:47) Building Affirm's Culture\n\n(00:39:55) A Lender Without Late Fees\n\n(00:45:24) What's Still Broken in Finance\n\n(00:51:49) What Drives Growth at Scale\n\n(00:55:16) The SEAL Team Inside Affirm\n\n(01:01:46) Making Room for Deep Work\n\n(01:04:14) A Family Education in Grit\n\n(01:08:07) The Next Era of Entrepreneurship\n\n(01:10:37) The Kindness That Led to Affirm",
+    "published": "2026-12-29",
+    "week": "2026-W53",
+    "audio_url": "https://traffic.megaphone.fm/CLS5739266872.mp3",
+    "transcript_url": null,
+    "episode_url": "https://colossus.com/episode/return-on-ideas/",
+    "type": "podcast",
+    "duration_secs": 4392,
+    "transcript_length": 40167,
+    "speaker": "",
+    "one_line_summary": "Ramp’s 5% annual savings and 3.2x faster growth for customers illustrate how AI‑enabled platforms are reshaping finance teams, while Max Levchin stresses that human curiosity will still drive the next wave of technical innovation.",
+    "summary": "The interview highlights several AI‑powered platforms: Ramp claims to save businesses 5% annually and its customers grow 3.2 times faster than the average American business; 70,000 other companies use Ramp. WorkOS is positioned as the fastest way for AI teams—Open AI, Cursor, Anthropic, Perplexity, Purcell—to achieve enterprise readiness by providing SSO, SCIM, RBAC, and audit logs on day zero. Rogo, an AI platform for financial institutions, serves tens of thousands of bankers and investors, automating deal screening, drafting, outreach, and diligence while building a secure institutional memory. Levchin discusses the future of technical work, arguing that AI will handle grunt tasks but humans will still need to generate new questions and drive innovation. He also reflects on a 2011 “Blueprint” project with Peter Thiel and Gary Kasparov, emphasizing the need for more entrepreneurship focused on essential industries such as food, water, healthcare, energy, and finance.",
+    "key_themes": [
+      "AI‑enabled finance platforms",
+      "Enterprise adoption of AI tools",
+      "Future of technical work"
+    ],
+    "market_signals": [
+      "Ramp saves businesses 5% annually on average",
+      "Ramp customers grow 3.2 times faster than the average American business",
+      "70,000 other businesses run on Ramp",
+      "WorkOS provides SSO, SCIM, RBAC, and audit logs on day zero",
+      "Rogo serves tens of thousands of bankers and investors"
+    ],
+    "framework_insights": [
+      "AI will automate grunt work but humans must generate new questions to sustain innovation",
+      "Enterprise AI adoption hinges on core capabilities like SSO, SCIM, RBAC, and audit logs",
+      "Successful AI platforms focus on domain expertise (e.g., finance, healthcare) rather than generic chatbots",
+      "Entrepreneurship should target essential industries to solve global problems",
+      "Health AI can fill knowledge gaps and accelerate medical breakthroughs"
+    ],
+    "market_relevance": "Investors should watch AI‑enabled finance and health platforms for cost savings and growth, while recognizing that human creativity remains essential for long‑term innovation."
+  },
+  {
     "id": "613678e9b89bad788736192ebd4d4895",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
