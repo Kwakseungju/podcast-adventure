@@ -1,5 +1,45 @@
 [
   {
+    "id": "81472abf65522276111b37f9d6c9d073",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+    "description": "<p>For nearly half a century, Lou Crandall has published an enormously influential weekly newsletter called the Money Market Observer. In other words, for as long as modern money markets have existed, Crandall has been one of their most perceptive observers. Crandall, chief economist at Wrightson ICAP, is about to retire, and today's episode is a sort of exit interview with the legendary analyst, and he has plenty of war stories to share. We talk to him about his time at the New York Fed in the 1980s and how central banking developed under Paul Volcker, how money market work has changed in the last few decades, and the scariest moments he's seen in his career.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Wall Street&rsquo;s Strategies to Navigate Growing Calls to Tax the Rich</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Gold Wavers as Traders Look to Fed Minutes for Clues on Rates</a></p> <p>Only <a href=\"http://Bloomberg.com\">Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-31",
+    "week": "2026-W53",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/446b88aa-c7ac-4a51-bb59-b530012d3d76/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/446b88aa-c7ac-4a51-bb59-b530012d3d76/transcript?format=TextWithTimestamps&t=1798655014",
+    "episode_url": "https://omny.fm/shows/odd-lots/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+    "type": "podcast",
+    "duration_secs": 3997,
+    "transcript_length": 59069,
+    "speaker": "Lou Crandall — Chief Economist, Wrightson ICAP",
+    "one_line_summary": "Lou Crandall recounts how the Fed’s shift from reserve targeting to interest‑rate targeting reshaped monetary policy and exposed the fragility of the repo market.",
+    "summary": "The interview chronicles Lou Crandall’s 44‑year career, beginning with his accidental entry into the New York Fed in 1980 during Volcker’s reserve‑targeting era. He describes the manual, spreadsheet‑based reserve forecasting that was “made up as we went along” and the subsequent transition to a borrowed‑reserve system that ultimately led to the 1982 Garnett‑Sensher‑Main Act and deposit deregulation. Crandall highlights the Fed’s reluctance to announce its operating tools, noting that the Fed only re‑introduced proactive repo operations in September 2019 after a period of ample reserves. He emphasizes that market sentiment (“vibes”) still plays a role in assessing reserve adequacy, even as the Fed’s tools have evolved.\n\nKey points include the historical evolution of reserve forecasting, the impact of the 1982 deregulation on monetary aggregates, and the Fed’s recent re‑emergence of standing repo operations as a signal of ample reserves. The conversation underscores how institutional inertia and the Fed’s desire to avoid appearing as a price‑setter have shaped monetary policy practice.\n\nThe discussion also touches on the broader lesson that the Fed’s tools are often “made up as we go along,” and that market participants must remain vigilant for signs of regime shifts, such as the transition from ample to non‑ample reserves.\n",
+    "key_themes": [
+      "Evolution of Fed tools",
+      "Reserve forecasting and manual processes",
+      "Repo market dynamics"
+    ],
+    "market_signals": [
+      "The Fed’s proactive repo operations were re‑introduced in September 2019 after a period of ample reserves.",
+      "The Fed stopped using standing repo operations during the ample reserves regime.",
+      "The Fed’s shift to a borrowed‑reserve system in the early 1980s led to the 1982 Garnett‑Sensher‑Main Act and deposit deregulation.",
+      "The Fed’s reserve forecasting was “made up as we went along” and relied on manual spreadsheets in 1980.",
+      "The Fed’s reluctance to announce its operating tools caused a delay in re‑introducing proactive repo operations."
+    ],
+    "framework_insights": [
+      "Reserve forecasting in the early 1980s was a manual, spreadsheet‑based exercise that highlighted the Fed’s lack of formal tools and the need for institutional learning.",
+      "The transition from reserve targeting to interest‑rate targeting required the Fed to develop new frameworks, illustrating how policy tools evolve with economic conditions.",
+      "The Fed’s reluctance to announce its operating tools demonstrates the tension between transparency and market perception in central bank policy.",
+      "The re‑introduction of proactive repo operations in 2019 shows how the Fed adapts its tools to changing market conditions and liquidity needs.",
+      "The concept of ‘vibes’ in assessing reserve adequacy reflects the importance of market sentiment in interpreting monetary policy signals."
+    ],
+    "market_relevance": "Understanding the Fed’s historical shift from reserve to interest‑rate targeting and its recent repo operations helps investors gauge liquidity conditions and anticipate potential policy adjustments that could affect bond yields and credit spreads."
+  },
+  {
     "id": "433f6c71c0e83bf9842a14e3c9f2ff85",
     "source_id": "in_good_company",
     "source_name": "In Good Company",
