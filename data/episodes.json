@@ -1,5 +1,72 @@
 [
   {
+    "id": "6d6f878d50b7bac9ec8374ad8bfd2fa5",
+    "source_id": "odd_lots",
+    "source_name": "Odd Lots",
+    "source_org": "Bloomberg",
+    "source_color": "#06b6d4",
+    "title": "The Odd Lots 2026 AMA Episode",
+    "description": "<p>It's our first episode of the new year and so, as has become tradition around here, we're spending it answering some of your questions! Odd Lots listeners have sent us their inquiries &mdash; and some even sent us video clips, which is a first for us &mdash; and we answered as many as we could. We talk about over-hyped topics, subjects we want to explore next year, AI doomsday scenarios, and much more.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Singapore Reels From Cyberattacks as AI Raises the Threat Level</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says</a></p> <p>Only <a href=\"http://bloomberg.com/\">Bloomberg - Business News, Stock Markets, Finance, Breaking &amp; World News</a> subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at&nbsp; <a href=\"https://www.bloomberg.com/subscriptions/oddlots?in_source=oddlotspodcast\">bloomberg.com/subscriptions/oddlots</a></p> <p><a href=\"http://bloomberg.com/subscriptions/oddlots\">Subscribe to the Odd Lots Newsletter</a><br /><strong>Join the conversation:</strong> <a href=\"https://discord.gg/oddlots\">discord.gg/oddlots</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2027-01-01",
+    "week": "2026-W53",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/8336609b-08ab-4c38-956a-b530012d52a6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8336609b-08ab-4c38-956a-b530012d52a6/transcript?format=TextWithTimestamps&t=1798654896",
+    "episode_url": "https://omny.fm/shows/odd-lots/the-odd-lots-2026-ama-episode",
+    "type": "podcast",
+    "duration_secs": 2780,
+    "transcript_length": 44254,
+    "speaker": "",
+    "one_line_summary": "Oil supply fears were overblown, chip depreciation hype fizzled, and rising term premiums signal growing debt‑risk concerns.",
+    "summary": "The hosts discuss the most overhyped story of 2026, concluding that the early‑year oil price spike—driven by the Iran war and the Strait of Hormuz closure—was not as catastrophic as feared, with pipelines adjusting quickly. They also note that the chip depreciation narrative, which suggested rapid obsolescence, turned out to be a mis‑hype as old chips’ value rose. In a separate thread, the conversation turns to insurance’s outsized influence on behavior and regulation, and the growing concern over the U.S. debt‑to‑GDP ratio, reflected in a rising term premium. The panel touches on health‑care complexity, AI’s role in private credit, and the need for a deeper dive into insurance and health‑care economics.\n\nKey arguments include the misreading of oil supply shocks, the persistence of chip value, the importance of insurance in shaping macro outcomes, and the political inertia around debt discussions.\n\nThe discussion also highlights the need for a three‑part series on insurance and health‑care, and the potential for AI to affect insurers’ balance sheets.",
+    "key_themes": [
+      "Oil supply mis‑hype",
+      "Chip depreciation narrative",
+      "Insurance’s macro influence"
+    ],
+    "market_signals": [
+      "Oil prices spiked but not as much as feared, and have been going down",
+      "Pipelines adjusted very, very quickly, surprising everyone",
+      "Old chips’ value has been going up, not down",
+      "Term premium has been rising in recent years, reflecting higher risk premium on long‑term debt",
+      "Debt crises tend to come about pretty suddenly, with a catalyst like growth slowing down"
+    ],
+    "framework_insights": [
+      "Overhyped stories often stem from early‑year panic that is later tempered by market adjustments",
+      "Insurance shapes behavior and regulatory standards, filling gaps left by government policy",
+      "Debt discussions are hampered by public skepticism of large numbers and a preference for status quo",
+      "AI hype can create false narratives about asset depreciation that mislead investors",
+      "Health‑care payment systems are opaque, creating uncertainty that can be exploited by investors"
+    ],
+    "market_relevance": "These signals suggest that investors should be wary of overreacting to supply shocks, monitor term premiums as a debt‑risk barometer, and consider the macro‑impact of insurance and health‑care dynamics in portfolio construction."
+  },
+  {
+    "id": "07447f67c74cc7a6203335fc3d172a9d",
+    "source_id": "in_good_company",
+    "source_name": "In Good Company",
+    "source_org": "Norges Bank Investment Management",
+    "source_color": "#14b8a6",
+    "title": "Bonus: Lessons from 2026",
+    "description": "<p>In this special episode of In Good Company, Nicolai Tangen looks back at 2026 and shares some of the lessons that stuck with him most from his conversations on the podcast. Hear from Jamie Dimon of JPMorgan Chase, Arvind Krishna of IBM, investor Mala Gaonkar, Nigerian industrialist Aliko Dangote, ECB President Christine Lagarde, Bill Ackman of Pershing Square, sports psychologist Anne Marte Pensgaard, Horizon Robotics founder Kai Yu, author Susan Cain and Finland's President Alexander Stubb. Whether you're running a company, building a career or just trying to get a little better at what you do, we hope there is something here to inspire you as the new year begins. Tune in!</p><p>The production team for this episode includes Isabelle Karlsson and PLAN-B's Niklas Figenschau Johansen. </p><p><br /></p><ul><li>Want to learn more about the fund? <u><a href=\"https://www.nbim.no/en/\" rel=\"noopener noreferrer\" target=\"_blank\">The fund | Norges Bank Investment Management (nbim.no)</a></u></li><li>Follow Nicolai Tangen on LinkedIn: <u><a href=\"https://www.linkedin.com/in/nicolai-tangen/\" rel=\"noopener noreferrer\" target=\"_blank\">Nicolai Tangen | LinkedIn</a></u></li><li>Follow NBIM on LinkedIn: <u><a href=\"https://www.linkedin.com/company/12557/admin/feed/posts/\" rel=\"noopener noreferrer\" target=\"_blank\">Norges Bank Investment Management: Administrator for bedriftsside | LinkedIn</a></u></li><li>Follow NBIM on Instagram: <u><a href=\"https://www.instagram.com/explore/locations/1688331664768381/norges-bank-investment-management/\" rel=\"noopener noreferrer\" target=\"_blank\">Explore Norges Bank Investment Management on Instagram</a></u></li></ul><hr /><p style=\"color: grey; font-size: 0.75em;\"> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener noreferrer\" style=\"color: grey;\" target=\"_blank\">acast.com/privacy</a> for more information.</p>",
+    "published": "2027-01-01",
+    "week": "2026-W53",
+    "audio_url": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b353af9d9839decff639ea3/media.mp3",
+    "transcript_url": null,
+    "episode_url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/bonus-lessons-from-2026",
+    "type": "podcast",
+    "duration_secs": 1248,
+    "transcript_length": 1879,
+    "speaker": "",
+    "one_line_summary": "The episode features a roster of high-profile guests but provides no specific market data or actionable insights.",
+    "summary": "The transcript announces a special episode of \"In Good Company\" hosted by Nicolai Tangen, reflecting on lessons from 2026. It lists several prominent guests, including Jamie Dimon, Arvind Krishna, Mala Gaonkar, Aliko Dangote, Christine Lagarde, Bill Ackman, Anne Marte Pensgaard, Kai Yu, Susan Cain, and Alexander Stubb. No substantive discussion, quotes, or market commentary is included in the provided text. The production credits mention Isabelle Karlsson and Niklas Figenschau Johansen, and the episode is hosted on Acast.",
+    "key_themes": [
+      "Guest lineup",
+      "Episode theme: lessons from 2026"
+    ],
+    "market_signals": [],
+    "framework_insights": [],
+    "market_relevance": "Without concrete data or analysis, the episode offers no immediate actionable information for investors."
+  },
+  {
     "id": "81472abf65522276111b37f9d6c9d073",
     "source_id": "odd_lots",
     "source_name": "Odd Lots",
@@ -38,6 +105,44 @@
       "The concept of ‘vibes’ in assessing reserve adequacy reflects the importance of market sentiment in interpreting monetary policy signals."
     ],
     "market_relevance": "Understanding the Fed’s historical shift from reserve to interest‑rate targeting and its recent repo operations helps investors gauge liquidity conditions and anticipate potential policy adjustments that could affect bond yields and credit spreads."
+  },
+  {
+    "id": "faa5f7966b0b1aea7a7b3c008c03dda8",
+    "source_id": "masters_in_business",
+    "source_name": "Masters in Business",
+    "source_org": "Bloomberg",
+    "source_color": "#eab308",
+    "title": "Wealth Care and Investing for Women: Masters in Business with Sylvia Kwan",
+    "description": "<p>Barry speaks with Sylvia Kwan, CEO of Ellevest, a wealth management firm built around the unique investing needs of women. They discuss why women are risk-aware rather than risk-averse, how Ellevest models women&rsquo;s distinct salary curves and longer lifespans, and the shift from traditional wealth management to \"wealth care\" focused on a client's overall well-being and intentional, impact-driven goals.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+    "published": "2026-12-31",
+    "week": "2026-W53",
+    "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/ffb7cac2-6dc4-4011-9531-b52f01353fb6/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+    "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ffb7cac2-6dc4-4011-9531-b52f01353fb6/transcript?format=TextWithTimestamps&t=1798570356",
+    "episode_url": "https://omny.fm/shows/masters-in-business/wealth-care-and-investing-for-women-masters-in-business-with-sylvia-kwan",
+    "type": "podcast",
+    "duration_secs": 3436,
+    "transcript_length": 51709,
+    "speaker": "Sylvia Kwan — CEO of Elvest",
+    "one_line_summary": "Women investors need goal‑based, risk‑aware advice that balances longevity, earnings trajectories, and personal goals, rather than a one‑size‑fits‑all approach.",
+    "summary": "Sylvia Kwan, CEO of Elvest, explains that women invest at a lower rate than men and that the financial industry has historically mis‑characterized women as risk‑averse.  She cites data showing women are \"risk aware\" and want a full picture of risks before investing.  Elvest’s model is goal‑based: clients set specific objectives such as college funding, retirement comfort, or philanthropy, and the platform tailors portfolios to those goals while accounting for longevity and career breaks.  Kwan notes that 60% of Elvest’s client base is women, but the firm also serves couples and single men, indicating the approach is not gender‑specific but rather client‑centric.\n\nKwan’s discussion also touches on her earlier career in quantitative finance, where she learned that pure optimization can produce \"palatable\" portfolios that investors will not accept.  She stresses the importance of edge cases, client experience, and the need to balance sophisticated analytics with understandable, actionable advice.\n\nKey data points include the 200,000 households that Financial Engines managed, the 4% rule as a rough guideline, and the 60% women client base at Elvest.",
+    "key_themes": [
+      "Gender‑specific investing",
+      "Goal‑based portfolio design",
+      "Risk awareness vs risk aversion"
+    ],
+    "market_signals": [
+      "200,000 households managed by Financial Engines",
+      "4% rule is a rough guideline, not a rule",
+      "60% of Elvest’s client base is women"
+    ],
+    "framework_insights": [
+      "Interaction assumption: relaxing independence of investors explains bubbles and crashes",
+      "Palatable portfolios: optimization alone is insufficient; client acceptance matters",
+      "Edge‑case focus: 10% of cases can break systems, so design for them",
+      "Client experience: interface must be clean and simple despite complex back‑end",
+      "Goal‑based framework: align portfolios with specific life goals rather than market benchmarks"
+    ],
+    "market_relevance": "The conversation highlights a growing niche for women‑centric wealth management, suggesting that firms offering goal‑based, risk‑aware solutions may capture a sizable market share and improve client engagement in a landscape where traditional models often miss key demographic needs."
   },
   {
     "id": "433f6c71c0e83bf9842a14e3c9f2ff85",
